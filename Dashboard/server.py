@@ -44,8 +44,13 @@ def check_level(d):
         if not isinstance(p,dict) or not isinstance(p.get('mesh'),str): raise ValueError('That file is not a level')
     return d
 S.setdefault('servers',[]); 
+def named(i,n):
+    """the same player, whatever they call themselves now: the old names are kept"""
+    u=S['users'].setdefault(i,dict(user_id=i,username='',created=now())); old=u['username']
+    if old and old!=n: u['names']=[x for x in u.get('names',[]) if x['name'] not in(old,n)][-19:]+[dict(name=old,until=now())]; note('name',f'{old} is now called {n} (#{i[:6].upper()})')
+    u['username']=n; u['last_login']=now(); return u
 def seen(i,n):
-    with lock: u=S['users'].setdefault(i,dict(user_id=i,username='',created=now())); u['username']=n; u['last_login']=now(); keep()
+    with lock: named(i,n); keep()
 def banned(i):
     b=next((b for b in S['bans'] if b['user_id']==i and (not b['until'] or b['until']>now())),None); return b and ((max(1,b['until']-now()) if b['until'] else 0),b['reason'])
 ADMIN=lambda: next((r['role_id'] for r in S['roles'] if r['role_name'].lower()=='admin'),None)
@@ -88,7 +93,7 @@ HOSTS=hosts.Hosts(lambda: [dict(x) for x in S['servers'] if x['on']],seen,banned
 def note(kind,text,dep=None): S['log'].insert(0,dict(id=nid(),time=now(),type=kind,text=text,deployment=dep)); del S['log'][500:]
 def view():
     t=now(); deps=[dict(d,online=t-d['last_seen']<40) for d in S['deployments'].values()]; on=[p['playerId'] for d in deps if d['online'] for p in d['players']]+[w['user'] for v in list(HOSTS.live.values()) for w in v['who']]
-    return dict(servers=[dict(x,**(HOSTS.live.get(x['id']) or dict(state='Starting',players=[],who=[])) if x['on'] else dict(state='Stopped',players=[],who=[])) for x in S['servers']],server_error=HOSTS.error,most=hosts.MOST,maps=hosts.MAPS,station_id=S['station_id'],config=S['config'],deployments=deps,users=[dict(u,online=u['user_id'] in on,roles=S['members'].get(u['user_id'],[]),banned=any(b['user_id']==u['user_id'] and (not b['until'] or b['until']>t) for b in S['bans'])) for u in S['users'].values()],roles=S['roles'],bans=[b for b in S['bans'] if not b['until'] or b['until']>t],log=S['log'][:200],events=sorted(S['events'],key=lambda e:e['start']),levels=levels(),level=active(),time=t)
+    return dict(servers=[dict(x,**(HOSTS.live.get(x['id']) or dict(state='Starting',players=[],who=[])) if x['on'] else dict(state='Stopped',players=[],who=[])) for x in S['servers']],server_error=HOSTS.error,most=hosts.MOST,maps=hosts.MAPS,station_id=S['station_id'],config=S['config'],deployments=deps,users=[dict(u,online=u['user_id'] in on,roles=S['members'].get(u['user_id'],[]),banned=any(b['user_id']==u['user_id'] and (not b['until'] or b['until']>t) for b in S['bans'])) for u in S['users'].values() if len(u['user_id'])==24],roles=S['roles'],bans=[b for b in S['bans'] if not b['until'] or b['until']>t],log=S['log'][:200],events=sorted(S['events'],key=lambda e:e['start']),levels=levels(),level=active(),time=t)
 def length(h):
     n,w=next(((h/k,w) for k,w in((168,'week'),(24,'day'),(1,'hour')) if h>=k and h%k==0),(h*60,'minute')); return f'{n:g} {w}'+('' if n==1 else 's')
 def text(b,k,most=200,need=True):
@@ -285,7 +290,7 @@ def game(method,path,b):
             kind=str(b.get('event_type',''))[:40]; e=b.get('event_data') or '{}'; e=json.loads(e) if isinstance(e,str) else e; d['last_seen']=now()
             if kind=='state':
                 d['players']=[dict(playerId=str(q.get('playerId'))[:64],playerName=str(q.get('playerName'))[:40]) for q in e.get('players',[])[:200]]; d['arenas']=[dict(name=str(a.get('name'))[:60],state=str(a.get('state'))[:30],score=[int(x) for x in a.get('score',[0,0])[:2]],clock=float(a.get('clock',0))) for a in e.get('arenas',[])[:60]]
-                for q in d['players']: u=S['users'].setdefault(q['playerId'],dict(user_id=q['playerId'],username='',created=now())); u['username']=q['playerName']; u['last_login']=now()
+                [named(q['playerId'],q['playerName']) for q in d['players'] if re.fullmatch('[0-9a-f]{24}',q['playerId'])]
             elif kind=='server_launched': note(kind,'Game started',p[1])
             elif kind=='gamemode_started': note(kind,'Match started: '+str(e.get('slot_id'))[:60],p[1])
             elif kind=='gamemode_stopped': note(kind,'Match over: '+str(e.get('slot_id'))[:60]+' '+' - '.join(str(x) for x in e.get('scores',[])[:2]),p[1])

@@ -24,9 +24,10 @@ class Hosts(threading.Thread):
             if q['net'] and q['state']=='Online' and not q['gate']: s.show(q)
     def staffroom(s,h,only=None,said=''):   # tells everyone whether they are staff and who is muted for all, when that changed
         mute=','.join(str(a) for a,i in sorted(h['ids'].items()) if s.muted(i))
+        who=','.join(f'{a}:{i[:6].upper()}' for a,i in sorted(h['ids'].items()))   # the first six signs of their number, which stays when the name changes
         for a,i in list(h['ids'].items()):
-            t=('1' if s.staff(i) else '0')+'\n'+mute
-            if h['told'].get(a)!=t or a==only: h['told'][a]=t; s.say(h,14,t+'\n'+(said if a==only else ''),a)
+            t=(('1' if s.staff(i) else '0')+'\n'+mute,who if s.staff(i) else '')
+            if h['told'].get(a)!=t or a==only: h['told'][a]=t; s.say(h,14,t[0]+'\n'+(said if a==only else '')+'\n'+t[1],a)
     def request(s,h,sid,a,d):   # someone on the station pressed a button on the admin page
         me=h['ids'].get(a); w=d.decode('utf-8','replace').split('\n')
         if not me or not s.staff(me) or not s.ask or len(w)<3: return
