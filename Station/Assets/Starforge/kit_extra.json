@@ -1,0 +1,3076 @@
+{
+ "materials": [
+  {
+   "name": "DefaultMaterial",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Engine/EngineMaterials/DefaultMaterial.0"
+  },
+  {
+   "name": "MI_IntegrityToolB",
+   "baseMap": "T_IntegrityToolB_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Characters/Cosmetics/Forearm/Materials/MI_IntegrityToolB.0"
+  },
+  {
+   "name": "MI_VFX_CTFBaseFX01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    0,
+    0.021536
+   ],
+   "glow": [
+    0.8,
+    0.0,
+    0.0172288
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/BaseSpawn/MI_VFX_CTFBaseFX01a.0"
+  },
+  {
+   "name": "MI_VFX_CTFTeleport01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/BaseSpawn/MI_VFX_CTFTeleport01a.0"
+  },
+  {
+   "name": "MI_CTFBaseBubble01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/BaseSphere/MI_CTFBaseBubble01a.0"
+  },
+  {
+   "name": "MI_VFX_CTFOutline01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/BaseSphere/MI_VFX_CTFOutline01a.0"
+  },
+  {
+   "name": "MI_VFX_CTFOutlineFlag01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/BaseSphere/MI_VFX_CTFOutlineFlag01a.0"
+  },
+  {
+   "name": "MI_VFX_FlagPoint01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/Celebration/MI_VFX_FlagPoint01a.0"
+  },
+  {
+   "name": "MI_VFX_FlagPointBeam01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.033455,
+    0,
+    1
+   ],
+   "glow": [
+    0.026764,
+    0.0,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/Celebration/MI_VFX_FlagPointBeam01a.0"
+  },
+  {
+   "name": "MI_VFX_FlagPointCyl01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.033455,
+    0,
+    1
+   ],
+   "glow": [
+    0.026764,
+    0.0,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/CTF/Celebration/MI_VFX_FlagPointCyl01a.0"
+  },
+  {
+   "name": "MI_COS_Disk01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Cosmetics/Generic/MI_COS_Disk01a.0"
+  },
+  {
+   "name": "MI_DoorFade_Draft_6m",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.052861,
+    0.14996,
+    0.854993
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/FadeDoors/MI_DoorFade_Draft_6m.0"
+  },
+  {
+   "name": "MI_VFX_GeneralCelebration01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    1,
+    0
+   ],
+   "glow": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Celebrations/GeneralCelebration01/MI_VFX_GeneralCelebration01a.0"
+  },
+  {
+   "name": "MI_VFX_Ping01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.859016,
+    1,
+    0
+   ],
+   "glow": [
+    0.6872128000000001,
+    0.8,
+    0.0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Indicators/Ping/MI_VFX_Ping01a.0"
+  },
+  {
+   "name": "MI_VFX_Questindicators01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.427083,
+    0.216223,
+    0.028917
+   ],
+   "glow": [
+    0.34166640000000004,
+    0.1729784,
+    0.023133600000000004
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Indicators/Quest_Indicator01/MI_VFX_Questindicators01a.0"
+  },
+  {
+   "name": "MI_VFX_SpotlightUp",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.427083,
+    0.216223,
+    0.028917
+   ],
+   "glow": [
+    0.34166640000000004,
+    0.1729784,
+    0.023133600000000004
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Indicators/Quest_Indicator01/MI_VFX_SpotlightUp.0"
+  },
+  {
+   "name": "MI_VFX_LaserPointer01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.239,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.1912,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Pointer/MI_VFX_LaserPointer01a.0"
+  },
+  {
+   "name": "MI_Signs_GenericMainframe01a",
+   "baseMap": "T_VFX_SignsGeneric_Mainframe01a.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Signs/Generic/Mainframe01/MI_Signs_GenericMainframe01a.0"
+  },
+  {
+   "name": "MI_VFX_SignsGeneric_QuestKiosk_Earn01",
+   "baseMap": "T_VFX_SignsGeneric_QuestKiosk_Earn01.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/GeneralFX/Signs/Generic/QuestKiosk_Earn01/MI_VFX_SignsGeneric_QuestKiosk_Earn01.0"
+  },
+  {
+   "name": "MI_VFX_Bloodwater01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Golf/Water/MI_VFX_Bloodwater01a.0"
+  },
+  {
+   "name": "Widget3DPassThrough_NoDepth_Inst",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/HUD/Widget3DPassThrough_NoDepth_Inst.0"
+  },
+  {
+   "name": "MI_RibbonTrail_Tex01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.029875,
+    0,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/MeshTrail/MI_RibbonTrail_Tex01a.0"
+  },
+  {
+   "name": "MI_VFX_HandBallDissolve01",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Player/HandBall/MI_VFX_HandBallDissolve01.0"
+  },
+  {
+   "name": "M_PlayerHandSlap",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Player/HandSlap/M_PlayerHandSlap.0"
+  },
+  {
+   "name": "MI_VFX_MeshVFX01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.017918,
+    0.510417
+   ],
+   "glow": [
+    0.0,
+    0.0143344,
+    0.4083336
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Player/Thrusters/Mesh_Thrusters/MI_VFX_MeshVFX01a.0"
+  },
+  {
+   "name": "M_SpeedLines",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/SpeedLines/M_SpeedLines.0"
+  },
+  {
+   "name": "MI_FlipbookSpriteAlpha01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    0.052352,
+    0
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Station/Fireworks/MI_FlipbookSpriteAlpha01a.0"
+  },
+  {
+   "name": "MI_TrimSheet_MTEMS01a",
+   "baseMap": "T_Trim_Mech_03.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_Trimsheet_01b_ems2.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    1.7327430000000001,
+    2.3506139999999998
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Station/MainThrusters/MI_TrimSheet_MTEMS01a.0"
+  },
+  {
+   "name": "MI_PortalEdge_01",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.239951,
+    0,
+    0.887153
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Station/SkyboxTransfer/01/MI_PortalEdge_01.0"
+  },
+  {
+   "name": "MI_VFX_DF2_Stage3",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    0,
+    0.049839
+   ],
+   "glow": [
+    0.8,
+    0.0,
+    0.0398712
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Station/SkyboxTransfer/01/MI_VFX_DF2_Stage3.0"
+  },
+  {
+   "name": "MI_VFX_Nebula02a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.27451,
+    0.058824,
+    0.180392
+   ],
+   "glow": [
+    0.219608,
+    0.0470592,
+    0.14431360000000001
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Station/Station_Movement/Nebula01/MI_VFX_Nebula02a.0"
+  },
+  {
+   "name": "MI_VFX_BounceAura",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.838694,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.6709552000000001,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Effects/Techtree/Items/Rockets/MI_VFX_BounceAura.0"
+  },
+  {
+   "name": "MI_TKB_ArenaBoostA",
+   "baseMap": "T_TKB_BoostLargeA_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_TKB_BoostLargeA_ALB.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/Arena/MI_TKB_ArenaBoostA.0"
+  },
+  {
+   "name": "MI_Catwalk_Grey",
+   "baseMap": "T_Catwalk_Grey_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_Catwalk_Grey_E.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    1.752885,
+    3.0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/Catwalks/MI_Catwalk_Grey.0"
+  },
+  {
+   "name": "MI_COS_GolfCart",
+   "baseMap": "T_COS_GolfCart_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/ClubCart/Materials/MI_COS_GolfCart.0"
+  },
+  {
+   "name": "MI_Door_Ind",
+   "baseMap": "T_Door_Ind_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_Door_Ind_E.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    1.597245,
+    2.36979
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/Doors/MI_Door_Ind.0"
+  },
+  {
+   "name": "MI_Targets02a",
+   "baseMap": "T_PC_Target01_E.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/Dribble_Targets/MI_Targets02a.0"
+  },
+  {
+   "name": "MI_ElectricalBox_02a",
+   "baseMap": "T_ElectricalBox_02_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/ElectricalBoxes/MI_ElectricalBox_02a.0"
+  },
+  {
+   "name": "MI_ElectricalBox_06a",
+   "baseMap": "SM_ElectricalBox_06_Electrical_Box_6_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "SM_ElectricalBox_06_Electrical_Box_6_Emissive.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/ElectricalBoxes/MI_ElectricalBox_06a.0"
+  },
+  {
+   "name": "MI_FloatingPlatform_01a",
+   "baseMap": "T_FloatingPlatform_01.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_FloatingPlatform_01_E.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    1,
+    1,
+    1
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/FloatingPlatform/MI_FloatingPlatform_01a.0"
+  },
+  {
+   "name": "MI_FloatingPlatform_02",
+   "baseMap": "T_FloatingPlatform_02.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_FloatingPlatform_02_E.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    3.0,
+    2.633682
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/FloatingPlatform/MI_FloatingPlatform_02.0"
+  },
+  {
+   "name": "MI_Monitor_Screen_03a_ColorSwatch_Inst",
+   "baseMap": "T_Monitor_Screen.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_Monitor_Screen.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/Monitor_Large_01/Material/MI_Monitor_Screen_03a_ColorSwatch_Inst.0"
+  },
+  {
+   "name": "MI_PulseMachine_01",
+   "baseMap": "SM_PulseMachine_PulseMachine_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "SM_PulseMachine_PulseMachine_Emissive.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Props/Small_Machines/MI_PulseMachine_01.0"
+  },
+  {
+   "name": "MI_HLD_HollowFrame_Pumpkin_01",
+   "baseMap": "T_HollowFrame_HelmetA_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Holiday/Halloween/MI_HLD_HollowFrame_Pumpkin_01.0"
+  },
+  {
+   "name": "MI_Parallax_CrystalEdge01a",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.161458,
+    0.010334
+   ],
+   "glow": [
+    0.0,
+    0.24218699999999999,
+    0.015501
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Parkour/Structures/Crystal/MI_Parallax_CrystalEdge01a.0"
+  },
+  {
+   "name": "MI_SHP_Wall_March2026",
+   "baseMap": "T_TKB_OnboardingMarch2026.png",
+   "swatch": "T_ColorSwatch_TKB.png",
+   "mask": "",
+   "emission": "T_TKB_OnboardingMarch2026.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.33,
+    0.33,
+    0.33
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Shop/Materials/MI_SHP_Wall_March2026.0"
+  },
+  {
+   "name": "MI_SHP_Wall_May2026",
+   "baseMap": "T_TKB_OnboardingMay2026.png",
+   "swatch": "T_ColorSwatch_TKB.png",
+   "mask": "",
+   "emission": "T_TKB_OnboardingMay2026.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.33,
+    0.33,
+    0.33
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Shop/Materials/MI_SHP_Wall_May2026.0"
+  },
+  {
+   "name": "MI_TKB_Driftblitz_02",
+   "baseMap": "T_Grass_Tile_BW2.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Soccer/Arena/MI_TKB_Driftblitz_02.0"
+  },
+  {
+   "name": "MI_VFX_ArenaDoorEffect",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    1,
+    0.137381
+   ],
+   "glow": [
+    0.0,
+    0.8,
+    0.10990480000000001
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Tackleball/Arena/Materials/MI_VFX_ArenaDoorEffect.0"
+  },
+  {
+   "name": "MI_TKB_Signage_01",
+   "baseMap": "T_TKB_Signage_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_TKB_Signage_E.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Sets/Tackleball/Signs/MI_TKB_Signage_01.0"
+  },
+  {
+   "name": "MI_OrionShip_02",
+   "baseMap": "T_OrionShip_02_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Vista/Orion/MI_OrionShip_02.0"
+  },
+  {
+   "name": "MI_SM_Vista_May_01",
+   "baseMap": "T_SM_Vista_May_01_BaseColor_02.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Vista/PKR/MI_SM_Vista_May_01.0"
+  },
+  {
+   "name": "MI_TKB_Vista_Standins_03",
+   "baseMap": "T_TKB_Vista_Standins_03_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Enviro/Vista/TKB/MI_TKB_Vista_Standins_03.0"
+  },
+  {
+   "name": "MI_Emissive_Purple",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.0,
+    0,
+    0.0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/Enviro/Emissive/MI_Emissive_Purple.0"
+  },
+  {
+   "name": "MI_CLB_PinkTree_01",
+   "baseMap": "T_Grass_Tile_BW2.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    0.203218,
+    0.572306
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/Enviro/Floors/CLB/MI_CLB_PinkTree_01.0"
+  },
+  {
+   "name": "MI_Lighting_TKB_Purple",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.0,
+    0,
+    0.0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/Enviro/Lighting/MI_Lighting_TKB_Purple.0"
+  },
+  {
+   "name": "MI_Screen_OrbitalStatus",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_Screen_OrbitalStatus.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/Enviro/Screens/MI_Screen_OrbitalStatus.0"
+  },
+  {
+   "name": "MI_SIM_Arena_01",
+   "baseMap": "T_ArenaFloorA_ALB.png",
+   "swatch": "T_ColorSwatch_SIM.png",
+   "mask": "",
+   "emission": "T_ArenaFloorA_ALB.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": true,
+   "source": "/Game/A2/MaterialLibrary/Enviro/Trims/SIM/MI_SIM_Arena_01.0"
+  },
+  {
+   "name": "MI_TKB_Trim_Mech_03_CSMD2",
+   "baseMap": "A2_Content_A2_MaterialLibrary_Enviro_Trims_Trim_Mech_Textures_T_Trim_Mech_03_BEMT_Base.png",
+   "swatch": "T_ColorSwatch_TKB.png",
+   "mask": "A2_Content_A2_MaterialLibrary_Enviro_Trims_Trim_Mech_Textures_T_Trim_Mech_03_BEMT_Mask.png",
+   "emission": "T_Trim_Mech_03_E.png",
+   "tint": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "glow": [
+    0.313989,
+    0.401978,
+    0.603828
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": true,
+   "source": "/Game/A2/MaterialLibrary/Enviro/Trims/TKB/MI_TKB_Trim_Mech_03_CSMD2.0"
+  },
+  {
+   "name": "MI_BasicColor_Signage_Gray",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.502887,
+    0.502887,
+    0.502887
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/PrototypeMats/MI_BasicColor_Signage_Gray.0"
+  },
+  {
+   "name": "MI_BlockGrid_Brown",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.39757,
+    0.173972,
+    0.07059
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/PrototypeMats/MI_BlockGrid_Brown.0"
+  },
+  {
+   "name": "MI_BlockGrid_Cyan",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.213171,
+    0.93284,
+    0.998264
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/PrototypeMats/MI_BlockGrid_Cyan.0"
+  },
+  {
+   "name": "MI_BlockGrid_White",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/PrototypeMats/MI_BlockGrid_White.0"
+  },
+  {
+   "name": "MI_BlockOut_Hex",
+   "baseMap": "T_ArenaPatternA.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/PrototypeMats/MI_BlockOut_Hex.0"
+  },
+  {
+   "name": "MI_EmissiveLight_Cool_Bright",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.432318,
+    0.519327,
+    0.745404
+   ],
+   "glow": [
+    0.648477,
+    0.7789904999999999,
+    1.118106
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/PrototypeMats/MI_EmissiveLight_Cool_Bright.0"
+  },
+  {
+   "name": "MI_Surface_Base_DeepBlue",
+   "baseMap": "T_DetailTextureTest02_Rough2.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.109387,
+    0.241819,
+    0.435268
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/MaterialLibrary/Scraprun/MI_Surface_Base_DeepBlue.0"
+  },
+  {
+   "name": "MI_BoostPad",
+   "baseMap": "T_BoostPad_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Progression/BoostPad/MI_BoostPad.0"
+  },
+  {
+   "name": "MI_HandHold",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Progression/Climbing/MI_HandHold.0"
+  },
+  {
+   "name": "MI_ImplosionGrenade",
+   "baseMap": "T_ImplosionGrenade_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Progression/ImplosionGrenade/MI_ImplosionGrenade.0"
+  },
+  {
+   "name": "MI_JumpPad",
+   "baseMap": "T_JumpPad_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Progression/JumpPad/MI_JumpPad.0"
+  },
+  {
+   "name": "MI_Quest_ChipCube_C",
+   "baseMap": "T_Quest_ChipCube_01b_M.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/Progression/TimedQuest/Material/MI_Quest_ChipCube_C.0"
+  },
+  {
+   "name": "MI_PRG_BadmintonRacquet",
+   "baseMap": "T_PRG_BadmintonRacquet_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/BadmintonRacquet/Material/MI_PRG_BadmintonRacquet.0"
+  },
+  {
+   "name": "MI_PRG_BatBasic",
+   "baseMap": "T_PRG_BatBasic_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Bat/Material/MI_PRG_BatBasic.0"
+  },
+  {
+   "name": "MI_PRG_BatBolted",
+   "baseMap": "T_PRG_BatBolted_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Bat/Material/MI_PRG_BatBolted.0"
+  },
+  {
+   "name": "MI_PROG_Bat",
+   "baseMap": "T_PROG_Bat_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Bat/Material/MI_PROG_Bat.0"
+  },
+  {
+   "name": "MI_PRG_Cricket",
+   "baseMap": "T_PRG_Cricket_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Cricket/Material/MI_PRG_Cricket.0"
+  },
+  {
+   "name": "MI_PROG_GolfClub",
+   "baseMap": "T_PROG_GolfClub_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/GolfClub/Material/MI_PROG_GolfClub.0"
+  },
+  {
+   "name": "MI_PRG_Hammer_B",
+   "baseMap": "T_PRG_Hammer_B_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Hammer/Material/MI_PRG_Hammer_B.0"
+  },
+  {
+   "name": "MI_PRG_HockeyGoaler",
+   "baseMap": "T_PRG_HockeyGoaler_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/HockeyStick/Material/MI_PRG_HockeyGoaler.0"
+  },
+  {
+   "name": "MI_PROG_HockeyStick",
+   "baseMap": "T_PROG_HockeyStick_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/HockeyStick/Material/MI_PROG_HockeyStick.0"
+  },
+  {
+   "name": "MI_PRG_JaiAlaiB",
+   "baseMap": "T_PRG_JaiAlaiB_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/JaiAlai/Material/MI_PRG_JaiAlaiB.0"
+  },
+  {
+   "name": "MI_PRG_Lacrosse",
+   "baseMap": "T_PRG_Lacrosse_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Lacrosse/Material/MI_PRG_Lacrosse.0"
+  },
+  {
+   "name": "MI_PRG_Ninjato",
+   "baseMap": "T_PRG_Ninjato_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Ninjato/Material/MI_PRG_Ninjato.0"
+  },
+  {
+   "name": "MI_PRG_Paddle",
+   "baseMap": "T_PRG_Paddle_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Paddle/Material/MI_PRG_Paddle.0"
+  },
+  {
+   "name": "MI_PRG_Rapier",
+   "baseMap": "T_PRG_Rapier_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Rapier/Material/MI_PRG_Rapier.0"
+  },
+  {
+   "name": "MI_PRG_HoverRocket",
+   "baseMap": "T_PRG_HoverRocket_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Rockets/Material/MI_PRG_HoverRocket.0"
+  },
+  {
+   "name": "MI_PROG_Rocket",
+   "baseMap": "T_PROG_Rocket_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Rockets/Material/MI_PROG_Rocket.0"
+  },
+  {
+   "name": "MI_PRG_ShortSword",
+   "baseMap": "T_PRG_ShortSword_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/ShortSword/Material/MI_PRG_ShortSword.0"
+  },
+  {
+   "name": "MI_PRG_TableTennisRacquet",
+   "baseMap": "T_PRG_TableTennisRacquet_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/TableTennisRacquet/Material/MI_PRG_TableTennisRacquet.0"
+  },
+  {
+   "name": "MI_PROG_TennisRacquet",
+   "baseMap": "T_PROG_TennisRacquet_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/TennisRacquet/Material/MI_PROG_TennisRacquet.0"
+  },
+  {
+   "name": "MI_PROG_Umbrella",
+   "baseMap": "T_PROG_Umbrella_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Items/Umbrella/Material/MI_PROG_Umbrella.0"
+  },
+  {
+   "name": "MI_TechTree_E_LightStrip_T3",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_A2RobotC_Badge_FaceFace.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    2.421876,
+    0.7753349999999999,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    6.0,
+    6.0
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/Materials/MI_TechTree_E_LightStrip_T3.0"
+  },
+  {
+   "name": "MI_TechTree_Keys",
+   "baseMap": "T_PROG_Key_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/KeyComponets/Material/MI_TechTree_Keys.0"
+  },
+  {
+   "name": "MI_TechTree_Keys_B",
+   "baseMap": "T_PROG_Key_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/KeyComponets/Material/MI_TechTree_Keys_B.0"
+  },
+  {
+   "name": "MI_TechTree_Keys_C",
+   "baseMap": "T_PROG_Key_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/KeyComponets/Material/MI_TechTree_Keys_C.0"
+  },
+  {
+   "name": "MI_TechTree_Keys_D",
+   "baseMap": "T_PROG_Key_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/KeyComponets/Material/MI_TechTree_Keys_D.0"
+  },
+  {
+   "name": "MI_TechTree_Connectors",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.115496,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/Materials/MI_TechTree_Connectors.0"
+  },
+  {
+   "name": "MI_TechTree_Nodes_CS",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_A2RobotC_Badge_FaceFace.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    1.067802,
+    2.421876
+   ],
+   "glass": true,
+   "tile": [
+    1.0,
+    1.0
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/Materials/MI_TechTree_Nodes_CS.0"
+  },
+  {
+   "name": "MI_TechTree_Screen_A",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "T_Tile_TriPattern.png",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.0224862,
+    0.15,
+    0.035295749999999994
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/TreeModules/Materials/MI_TechTree_Screen_A.0"
+  },
+  {
+   "name": "MI_VFX_UnlockTrail",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/A2/TechTree/UnlockingTool/VFX/MI_VFX_UnlockTrail.0"
+  },
+  {
+   "name": "MI_ArenaBallA",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    0,
+    0
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/ARCHIVE/Materials/MI_ArenaBallA.0"
+  },
+  {
+   "name": "MI_ArenaBallA_Black",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/ARCHIVE/Materials/MI_ArenaBallA_Black.0"
+  },
+  {
+   "name": "MI_ArenaBallA_Blue",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.031327,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/ARCHIVE/Materials/MI_ArenaBallA_Blue.0"
+  },
+  {
+   "name": "MI_GoalEffectA",
+   "baseMap": "T_ArenaForceFieldG_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/ARCHIVE/Materials/MI_GoalEffectA.0"
+  },
+  {
+   "name": "MI_PrototypeGrid_Gray",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.18,
+    0.18,
+    0.18
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/ARCHIVE/Materials/MI_PrototypeGrid_Gray.0"
+  },
+  {
+   "name": "MI_VolleyFallNet_Blue",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.328842,
+    0.225695,
+    0.338542
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/ARCHIVE/Materials/MI_VolleyFallNet_Blue.0"
+  },
+  {
+   "name": "MI_ArcadeCabinetA__2",
+   "baseMap": "A2_Content_Developers_AnthonyHon_Bowling_Textures_T_ArcadeCabinetA_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/AnthonyHon/Bowling/Materials/MI_ArcadeCabinetA.0"
+  },
+  {
+   "name": "MI_VFX_BounceAura__2",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.838694,
+    1
+   ],
+   "glow": [
+    0.0,
+    0.6709552000000001,
+    0.8
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/Azrail/MI_VFX_BounceAura.0"
+  },
+  {
+   "name": "MI_SentinelBody",
+   "baseMap": "Sentinel_Base_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MarkPutong/Materials/MI_SentinelBody.0"
+  },
+  {
+   "name": "MI_SentinelEye",
+   "baseMap": "Sentinel_Eye_BaseColor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MarkPutong/Materials/MI_SentinelEye.0"
+  },
+  {
+   "name": "Tile_PKR_Floor_Test",
+   "baseMap": "T_PKR_Floor_Tiled_D.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MichaelHerrod/PKR_Tile_Floor/Tile_PKR_Floor_Test.0"
+  },
+  {
+   "name": "MI_OrionShip_01_0_HLOD",
+   "baseMap": "T_OrionShip_01_0_HLOD.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev/CombinedShip/MI_OrionShip_01_0_HLOD.0"
+  },
+  {
+   "name": "MI_RockTest4",
+   "baseMap": "SmoothRockTriangularC_basecolor.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev/Rocks/MI_RockTest4.0"
+  },
+  {
+   "name": "MM_Thruster_02_Inst",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.045801,
+    0.806952
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev/VFX/PortalVFX/MM_Thruster_02_Inst.0"
+  },
+  {
+   "name": "MI_ForcefieldEdge_NoDoubleSided_Inside",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.147031,
+    0.887153
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev_Materials/MI_ForcefieldEdge_NoDoubleSided_Inside.0"
+  },
+  {
+   "name": "MI_ForcefieldEdge_NoDoubleSided_White",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0.65625,
+    0.5625,
+    0.75
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev_Materials/MI_ForcefieldEdge_NoDoubleSided_White.0"
+  },
+  {
+   "name": "MI_Glass_ShieldEmitter",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    0,
+    0.312172,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev_Materials/MI_Glass_ShieldEmitter.0"
+  },
+  {
+   "name": "MI_UV3_ScrapRun_Pit",
+   "baseMap": "",
+   "swatch": "T_ColorSwatch_01b.png",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev_Materials/MI_UV3_ScrapRun_Pit.0"
+  },
+  {
+   "name": "MI_WPO_Door_SportsBar",
+   "baseMap": "T_Trim_Mech_03.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev_Materials/MI_WPO_Door_SportsBar.0"
+  },
+  {
+   "name": "MM_UV3_Test02_Inst2",
+   "baseMap": "",
+   "swatch": "T_ColorSwatch_01a.png",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/LookDev_Materials/MM_UV3_Test02_Inst2.0"
+  },
+  {
+   "name": "MI_ForcefieldWindows",
+   "baseMap": "T_ArenaForceFieldG_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/Vista/MI_ForcefieldWindows.0"
+  },
+  {
+   "name": "MI_VistaFlow_ExplodingStarBlue03_DepthFade",
+   "baseMap": "T_skybox_Nebula01.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/Vista/MI_VistaFlow_ExplodingStarBlue03_DepthFade.0"
+  },
+  {
+   "name": "MI_GasGiant_01",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    0.906184,
+    0.985939
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Developers/MitchelClayton/Vista/March26/MI_GasGiant_01.0"
+  },
+  {
+   "name": "MI_ForceFieldA__2",
+   "baseMap": "T_ArenaForceFieldH_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Environments/A2/MI_ForceFieldA.0"
+  },
+  {
+   "name": "Accent",
+   "baseMap": "",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/Environments/A2/Prototype/Accent.0"
+  },
+  {
+   "name": "MI_ShopMessageDecember2025",
+   "baseMap": "T_ShopMessageDecember2025.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": true,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/UI/Materials/MI_ShopMessageDecember2025.0"
+  },
+  {
+   "name": "MI_HeartBallA",
+   "baseMap": "T_HeartBallA_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/netcore/Balls/Materials/MI_HeartBallA.0"
+  },
+  {
+   "name": "MI_PingPongBallA",
+   "baseMap": "T_PingPongBallA_ALB.png",
+   "swatch": "",
+   "mask": "",
+   "emission": "",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "glow": [
+    0,
+    0,
+    0
+   ],
+   "glass": false,
+   "tile": [
+    1,
+    1
+   ],
+   "glowSwatch": false,
+   "source": "/Game/netcore/Balls/PingPongBall/Materials/MI_PingPongBallA.0"
+  }
+ ]
+}
