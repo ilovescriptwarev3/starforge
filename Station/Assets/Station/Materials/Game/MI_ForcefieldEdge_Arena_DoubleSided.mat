@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_ForcefieldEdge_Arena_DoubleSided
+  m_Shader: {fileID: 4800000, guid: d2a119b480cc5f44b873ce7f1e1db392, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S2:
+        m_Texture: {fileID: 2800000, guid: 56fb5cc2f8fab6b479b3a9af140c664e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S3:
+        m_Texture: {fileID: 2800000, guid: fa0de3bdb90762c44aa55d724bdb793a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 0
+    m_Colors:
+    - _M0: {r: 1, g: 2000, b: -0.00125, a: 0}
+    - _M1: {r: 0, g: 0.147031, b: 0.887153, a: 0}
+    - _M2: {r: 0, g: 0, b: 0, a: 0.3}
+    - _M3: {r: 0.5, g: 1, b: 0, a: -0.05}
+    - _M4: {r: 1, g: 0, b: 0, a: 1}
+    - _M5: {r: 0.6, g: 1, b: 8, a: 1}
+    - _M6: {r: 0, g: 0.05, b: 0.002, a: 0}
+    - _M7: {r: 0.05, g: 0.15, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

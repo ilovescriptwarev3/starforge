@@ -1,0 +1,211 @@
+{
+"items": [
+{
+"id": "BadgeConstruction",
+"slot": 17,
+"index": 21,
+"colors": []
+},
+{
+"id": "BadgeFaceFace",
+"slot": 17,
+"index": 18,
+"colors": []
+},
+{
+"id": "BadgeGirlsWhoDrift",
+"slot": 17,
+"index": 22,
+"colors": []
+},
+{
+"id": "BadgePasserClub",
+"slot": 17,
+"index": 121,
+"colors": []
+},
+{
+"id": "BadgeSecretOnion",
+"slot": 17,
+"index": 20,
+"colors": []
+},
+{
+"id": "ColorPreset02",
+"slot": 8,
+"index": 0,
+"colors": [
+"#00DD00",
+"#006500",
+"#006500",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset03",
+"slot": 8,
+"index": 0,
+"colors": [
+"#0055FF",
+"#002560",
+"#002560",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPresetBlitz",
+"slot": 8,
+"index": 0,
+"colors": [
+"#292929",
+"#19DD55",
+"#19DD55",
+"#00FFFD"
+]
+},
+{
+"id": "ColorPresetCrimsonLace",
+"slot": 8,
+"index": 0,
+"colors": [
+"#242424",
+"#8B1F1F",
+"#8B1F1F",
+"#F12F2F"
+]
+},
+{
+"id": "ColorPresetDefault",
+"slot": 8,
+"index": 0,
+"colors": [
+"#545454",
+"#BCBCBC",
+"#BCBCBC",
+"#00FFFD"
+]
+},
+{
+"id": "ColorPresetEventPurrizonEmissive",
+"slot": 8,
+"index": 0,
+"colors": [
+"#010101",
+"#EBF5F6",
+"#EBF5F6",
+"#75FF00"
+]
+},
+{
+"id": "ColorPresetHush",
+"slot": 8,
+"index": 0,
+"colors": [
+"#7D1C9A",
+"#5FB1FE",
+"#5FB1FE",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPresetLockJaw",
+"slot": 8,
+"index": 0,
+"colors": [
+"#CAC491",
+"#DC4724",
+"#DC4724",
+"#FB3908"
+]
+},
+{
+"id": "ColorPresetSkelexe",
+"slot": 8,
+"index": 0,
+"colors": [
+"#F2E8FF",
+"#47464B",
+"#47464B",
+"#34F781"
+]
+},
+{
+"id": "EyesBlink",
+"slot": 4,
+"index": 0,
+"colors": []
+},
+{
+"id": "EyesBlinkBloodByte",
+"slot": 4,
+"index": 56,
+"colors": []
+},
+{
+"id": "EyesBlinkEqualizer",
+"slot": 4,
+"index": 8,
+"colors": []
+},
+{
+"id": "EyesBlinkGraph",
+"slot": 4,
+"index": 13,
+"colors": []
+},
+{
+"id": "EyesBlinkPlus",
+"slot": 4,
+"index": 61,
+"colors": []
+},
+{
+"id": "EyesBlinkRustGut",
+"slot": 4,
+"index": 53,
+"colors": []
+},
+{
+"id": "PatternDefault",
+"slot": 3,
+"index": 0,
+"colors": []
+},
+{
+"id": "PatternDustGlyph",
+"slot": 3,
+"index": 45,
+"colors": []
+},
+{
+"id": "PatternFloralDecay",
+"slot": 3,
+"index": 32,
+"colors": []
+},
+{
+"id": "PatternLightningBolt",
+"slot": 3,
+"index": 5,
+"colors": []
+},
+{
+"id": "PatternScarlettSnare",
+"slot": 3,
+"index": 47,
+"colors": []
+},
+{
+"id": "PatternStarMarkedEmissive",
+"slot": 3,
+"index": 35,
+"colors": []
+},
+{
+"id": "PatternWitherwood",
+"slot": 3,
+"index": 42,
+"colors": []
+}
+]
+}

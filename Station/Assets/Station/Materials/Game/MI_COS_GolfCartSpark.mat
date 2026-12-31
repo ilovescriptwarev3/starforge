@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_COS_GolfCartSpark
+  m_Shader: {fileID: 4800000, guid: 9127c6907fbb4a44b867438d372201e7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S13:
+        m_Texture: {fileID: 2800000, guid: da7d09781dab3c54787fe9ddf8a61c2b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S14:
+        m_Texture: {fileID: 2800000, guid: 139518ec39d569e4c881dcb49e501258, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S15:
+        m_Texture: {fileID: 18700000, guid: 7bc1310ab9ca17542ab6cafcc872645d, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.25, g: 0.25, b: 0.3, a: 0}
+    - _M1: {r: 16, g: 4, b: 700, a: -0.0016667}
+    - _M2: {r: 100, g: 0.0025, b: 0, a: 0}
+    - _M3: {r: 1, g: 1, b: 1, a: 20}
+    - _M4: {r: 0, g: 2, b: 0, a: 0}
+    - _M5: {r: 0, g: 0, b: 0, a: 0}
+    - _M6: {r: 1, g: 1, b: 0, a: 0}
+    - _M7: {r: 0.14996, g: 0.14996, b: 1, a: 0}
+    - _M8: {r: 0.090842, g: 0.514918, b: 0.597202, a: 0}
+    - _M9: {r: 0.124772, g: 0.147027, b: 0.250158, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

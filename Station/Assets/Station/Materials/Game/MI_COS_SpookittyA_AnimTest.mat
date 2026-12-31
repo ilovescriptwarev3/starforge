@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_COS_SpookittyA_AnimTest
+  m_Shader: {fileID: 4800000, guid: 533692c42a6755c45a97ae1c2a9d9014, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S6:
+        m_Texture: {fileID: 2800000, guid: 8325fd8f1d8c77b468a9d7af7d56787a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S7:
+        m_Texture: {fileID: 2800000, guid: 6b016c6c52409d14daf3b813700a2d50, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.25, g: 0.25, b: 2, a: 0}
+    - _M1: {r: 16, g: 4, b: 700, a: -0.0016667}
+    - _M10: {r: 0, g: 0, b: 0, a: 0}
+    - _M2: {r: 100, g: 0.0025, b: 1, a: 1}
+    - _M3: {r: 0, g: 0, b: 0, a: 0}
+    - _M4: {r: 0.075, g: 0.110417, b: 0.5, a: 0}
+    - _M5: {r: 0.9, g: 0.54, b: 0, a: 0}
+    - _M6: {r: 0.125, g: 0.145833, b: 0.25, a: 0.2}
+    - _M7: {r: 0, g: 1024, b: 1, a: 0}
+    - _M8: {r: 0.483332, g: 0, b: 0.46387, a: 0}
+    - _M9: {r: 1, g: 0, b: 0.75, a: 2}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

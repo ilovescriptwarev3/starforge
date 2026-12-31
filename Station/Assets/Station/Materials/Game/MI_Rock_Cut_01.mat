@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_Rock_Cut_01
+  m_Shader: {fileID: 4800000, guid: b325dc36deb79f04ba9deae71035fbe3, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S13:
+        m_Texture: {fileID: 2800000, guid: 6ed160eb2d475e446b2386a5cee7d90e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S14:
+        m_Texture: {fileID: 2800000, guid: 6ed160eb2d475e446b2386a5cee7d90e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S15:
+        m_Texture: {fileID: 2800000, guid: ac7773b7681875941a56dc3027bce77e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S16:
+        m_Texture: {fileID: 2800000, guid: 6fcbea26c5c53584d86ce15d184493fc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 5, g: 1, b: 0.25, a: 0}
+    - _M1: {r: 0, g: 0, b: 0, a: 1.5}
+    - _M2: {r: 1.5, g: -197.72507, b: 0.002, a: 0}
+    - _M3: {r: 0.3, g: 0.3, b: 0.3, a: 0}
+    - _M4: {r: 0.85, g: 0.85, b: 0.85, a: 0}
+    - _M5: {r: 0.25, g: 0.25, b: 0, a: 0}
+    - _M6: {r: 1, g: 1, b: 0, a: 0}
+    - _M7: {r: 2, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

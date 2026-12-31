@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_Water_01
+  m_Shader: {fileID: 4800000, guid: de18e1601f71dff458ffd478c63332fb, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S13:
+        m_Texture: {fileID: 2800000, guid: 66dea8600bfb9dd4c84475aa67a7fd11, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S14:
+        m_Texture: {fileID: 2800000, guid: 3f1143fe70ce26c4bbe391bd2352fed0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S15:
+        m_Texture: {fileID: 2800000, guid: 30f0150509f575c44b3a7ab82e15f06d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0, g: 0, b: 0, a: 0}
+    - _M1: {r: 0.5, g: 1.5, b: 30, a: 0.0009766}
+    - _M2: {r: 0.25, g: 15, b: 0, a: 0}
+    - _M3: {r: 0.050175, g: 0.313369, b: 0.932292, a: 0}
+    - _M4: {r: 0.022048, g: 0.055383, b: 0.230903, a: 100}
+    - _M5: {r: 0.01, g: 0, b: 0.125, a: 0.0625}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

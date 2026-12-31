@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_CLB_FloatingIslands_01
+  m_Shader: {fileID: 4800000, guid: 36536bfbe81828d449236e4b14f94e7a, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S13:
+        m_Texture: {fileID: 2800000, guid: 6ed160eb2d475e446b2386a5cee7d90e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S14:
+        m_Texture: {fileID: 2800000, guid: 8967463188275944282064b91b571754, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S15:
+        m_Texture: {fileID: 2800000, guid: 4e60e9e51db215b4995f8da52648b931, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S16:
+        m_Texture: {fileID: 2800000, guid: d5f1a6c2e6f802345b4db515d61db8cb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S17:
+        m_Texture: {fileID: 2800000, guid: fa0de3bdb90762c44aa55d724bdb793a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.025, g: 40, b: 2, a: 0}
+    - _M1: {r: 0, g: 0, b: 0, a: 0}
+    - _M10: {r: 0, g: 0, b: 2, a: -1}
+    - _M11: {r: 0.7, g: 0, b: 0, a: 0}
+    - _M2: {r: 0.627952, g: 0.64757, b: 0.637717, a: 0}
+    - _M3: {r: 1, g: 1, b: 0, a: 0}
+    - _M4: {r: 0.038954, g: 0.147027, b: 0.028486, a: 0}
+    - _M5: {r: 0.029464, g: 0.101562, b: 0.022481, a: 0}
+    - _M6: {r: 0.25, g: 0.25, b: 2, a: -1}
+    - _M7: {r: 0.031192, g: 0.090625, b: 0.020816, a: 0}
+    - _M8: {r: 0.095138, g: 0.16875, b: 0.046416, a: 0}
+    - _M9: {r: 0.07036, g: 0.052591, b: 0.031607, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

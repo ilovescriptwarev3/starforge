@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_VFX_MinimapTKBArena01a
+  m_Shader: {fileID: 4800000, guid: f900ff96deea7e7449c1b773b243f85d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S5:
+        m_Texture: {fileID: 2800000, guid: b568a4a1dc4ba3143978980719cda9fb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S6:
+        m_Texture: {fileID: 2800000, guid: 1428f003002ab794499f6112a0551341, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 3000, g: -0.001, b: 500, a: 0.002}
+    - _M1: {r: -0.277016, g: -5.14978, b: 6.14978, a: 0}
+    - _M2: {r: 0, g: 0.100934, b: 0.328125, a: 2}
+    - _M3: {r: 0, g: 0, b: 0, a: 0}
+    - _M4: {r: 1, g: 55, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

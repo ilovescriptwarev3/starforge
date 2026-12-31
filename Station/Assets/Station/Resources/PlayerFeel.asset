@@ -1,0 +1,1377 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72422b4803df3814e8e1e127c53456ba, type: 3}
+  m_Name: PlayerFeel
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerFeel
+  sounds:
+  - key: Play_PlayerPaddle_Attack
+    by: impulse
+    at:
+    - 0
+    - 255
+    - 531.4
+    - 820.8
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: a88c0d7d26ab49749ba27aca7886179f, type: 3}
+        - {fileID: 8300000, guid: 302c9cb4077ada945bc43107c9512620, type: 3}
+        - {fileID: 8300000, guid: 0869b5f0995709e4aa32e1a5c818b487, type: 3}
+        - {fileID: 8300000, guid: 6dfc9862232296243b5152921ae3ac25, type: 3}
+        - {fileID: 8300000, guid: 36e7c033ccd448942bcb9624eaddee35, type: 3}
+        - {fileID: 8300000, guid: 7a14f4479fe02c942a152493c4f2fb60, type: 3}
+        - {fileID: 8300000, guid: c075b0dd45289444aa712ba3e108555b, type: 3}
+        db: -7
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: ceb8e75c48a472b4985ee93377aafcaf, type: 3}
+        - {fileID: 8300000, guid: 9b14c1bca713c9f4d942d742cf033bd9, type: 3}
+        - {fileID: 8300000, guid: 1eddd9a002df6a047b4931ee4753c58e, type: 3}
+        - {fileID: 8300000, guid: 618fb7542636d8747bc01c787e0377a1, type: 3}
+        - {fileID: 8300000, guid: a07b044859f700c4b908f0dff5ad67cd, type: 3}
+        - {fileID: 8300000, guid: 6d17e310e8556794b807882155d2e0bc, type: 3}
+        - {fileID: 8300000, guid: 1991e1067a4004745b135992ea857a2d, type: 3}
+        - {fileID: 8300000, guid: 21c7d3e1e3caa8849bab4643383bf7cd, type: 3}
+        db: -9
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 35130692ea0204b4eba43730c217a836, type: 3}
+        - {fileID: 8300000, guid: 7f8c5aa43a70e774b8fbd6c2df124863, type: 3}
+        - {fileID: 8300000, guid: 1bb663780ced7fa409503a7dc872aec7, type: 3}
+        - {fileID: 8300000, guid: f5da85255c7d2de48b8e9ca7789175a0, type: 3}
+        - {fileID: 8300000, guid: 88e8e467075c7984893b6c707ba545f6, type: 3}
+        - {fileID: 8300000, guid: db1416f1018686a4493efac33c7bca38, type: 3}
+        - {fileID: 8300000, guid: be422c09053217046a949637c17bc931, type: 3}
+        db: -6
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: a961a96c5673e66479ac831175fe7d99, type: 3}
+        - {fileID: 8300000, guid: bcdb4cd9848576946bf111b5ee657bea, type: 3}
+        - {fileID: 8300000, guid: 8fc463aa97b905f4783fd32256f52c92, type: 3}
+        - {fileID: 8300000, guid: efbd8ccc9e27de442b6956c8a5e2c483, type: 3}
+        - {fileID: 8300000, guid: bf909a49deb15cd44a4cf699dc8d0581, type: 3}
+        - {fileID: 8300000, guid: 46e889ea3e8b85746a87730d1b129862, type: 3}
+        - {fileID: 8300000, guid: 7514d55cb74676842bebbc6feb9ebfce, type: 3}
+        db: -10
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+  - key: Play_PlayerPaddle_Release
+    by: reach
+    at:
+    - 0
+    - 395.4
+    - 656.4
+    - 890.7
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 84538a87d0a25e445a3c0a8e1a31866d, type: 3}
+        - {fileID: 8300000, guid: 5e39d68a8980ea34fb696711639066d9, type: 3}
+        - {fileID: 8300000, guid: e2b460b16b3cf3f4996569e48cf757bd, type: 3}
+        - {fileID: 8300000, guid: 6ed1b58f16740c041ae255b5d83aaeb5, type: 3}
+        - {fileID: 8300000, guid: 4810e972e9e307d40a36e759ed788546, type: 3}
+        - {fileID: 8300000, guid: 062f22318c841234d9c55355f9e5485f, type: 3}
+        db: -10
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: df0b3ed5be54aa64e867396f79a41986, type: 3}
+        - {fileID: 8300000, guid: ae012b652c0f6b94c8daa94183c30a9a, type: 3}
+        - {fileID: 8300000, guid: 488377cb715a4c94094c8bb6241ae2b6, type: 3}
+        - {fileID: 8300000, guid: b95e7a6dd37434f4a8103535b1df94a7, type: 3}
+        - {fileID: 8300000, guid: bcd5099825acd234887c7cdfa111f43e, type: 3}
+        db: -11
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 535a2511899fbca43816d921773b8a5e, type: 3}
+        - {fileID: 8300000, guid: 12fcae2650f52984d854d5b003d92ce6, type: 3}
+        - {fileID: 8300000, guid: 85984cb03d0be1d4d9285ea77e46d8dc, type: 3}
+        - {fileID: 8300000, guid: 67dc9d7b22d01eb4bbec42f6192daee8, type: 3}
+        - {fileID: 8300000, guid: baab2e8e0b59b0f4984e50350275585e, type: 3}
+        - {fileID: 8300000, guid: 2b8825b2fa08ee6418447163aa9984f1, type: 3}
+        db: -13
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 2541edfefbad24c43bbb05e27232038f, type: 3}
+        - {fileID: 8300000, guid: 34715375ab86a414e87eb28d676e11eb, type: 3}
+        - {fileID: 8300000, guid: 3a42b632501bd534f88385242c2d0adc, type: 3}
+        - {fileID: 8300000, guid: c2401f757b87fe44ea99d29d7e6bc3ff, type: 3}
+        - {fileID: 8300000, guid: 3e96a88f9dbe39c44a7a6ca12144c27f, type: 3}
+        - {fileID: 8300000, guid: c5f3898655bd7704092dc87a5fe0d993, type: 3}
+        db: -10
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 135.294
+          - 261.176
+          - 403.529
+          - 600
+          - 2000
+          y:
+          - -0.749
+          - -0.323
+          - -0.209
+          - -0.133
+          - 0.002
+          - 0
+  - key: Play_Player_HandSlide
+    by: speed
+    at:
+    - 0
+    - 350
+    - 750
+    far: 30
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 31de41f8fc9d1b9409974f88fa5389fa, type: 3}
+        db: -11
+        cents: 200
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 350
+          - 750
+          - 1800
+          y:
+          - -0.645
+          - -0.292
+          - 0
+          - 0
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -400
+          - -300
+          - -100
+          - 200
+          - 200
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 4
+          - 5.209
+          - 10
+          - 72.133
+          - 168.626
+          - 385.234
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.499
+          - -0.438
+          - -0.404
+          - -0.288
+          - -0.234
+          - -0.175
+          - 0
+          - 0
+      - clips:
+        - {fileID: 8300000, guid: 324ba5edee64c0b4fa3baa69d96407f1, type: 3}
+        db: -11
+        cents: 200
+        curves:
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -400
+          - -300
+          - -100
+          - 200
+          - 200
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 4
+          - 5.209
+          - 10
+          - 72.133
+          - 168.626
+          - 385.234
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.499
+          - -0.438
+          - -0.404
+          - -0.288
+          - -0.234
+          - -0.175
+          - 0
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: c381852f0ae8ce94fb59befed8e776ef, type: 3}
+        db: -16
+        cents: 100
+        curves:
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -400
+          - -300
+          - -100
+          - 200
+          - 200
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 4
+          - 5.209
+          - 10
+          - 72.133
+          - 168.626
+          - 385.234
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.499
+          - -0.438
+          - -0.404
+          - -0.288
+          - -0.234
+          - -0.175
+          - 0
+          - 0
+      - clips:
+        - {fileID: 8300000, guid: 54b0b8d08c8d13147bcda2823f88146a, type: 3}
+        db: -16
+        cents: 100
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -0.645
+          - -0.499
+          - -0.292
+          - 0
+          - 0
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -400
+          - -300
+          - -100
+          - 200
+          - 200
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 4
+          - 5.209
+          - 10
+          - 72.133
+          - 168.626
+          - 385.234
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.499
+          - -0.438
+          - -0.404
+          - -0.288
+          - -0.234
+          - -0.175
+          - 0
+          - 0
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: ec7ca785992df1241861b9e7dd588b08, type: 3}
+        db: -15
+        cents: 100
+        curves:
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -400
+          - -300
+          - -100
+          - 200
+          - 200
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 4
+          - 5.209
+          - 10
+          - 72.133
+          - 168.626
+          - 385.234
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.499
+          - -0.438
+          - -0.404
+          - -0.288
+          - -0.234
+          - -0.175
+          - 0
+          - 0
+      - clips:
+        - {fileID: 8300000, guid: 71108b499d065704ea90349b98c15fda, type: 3}
+        db: -15
+        cents: -100
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.645
+          - 0
+          - 0
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 350
+          - 750
+          - 1500
+          - 1800
+          y:
+          - -400
+          - -300
+          - -100
+          - 200
+          - 200
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 4
+          - 5.209
+          - 10
+          - 72.133
+          - 168.626
+          - 385.234
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.499
+          - -0.438
+          - -0.404
+          - -0.288
+          - -0.234
+          - -0.175
+          - 0
+          - 0
+  - key: Play_Player_BodySlide
+    by: speed
+    at:
+    - 0
+    - 1065
+    far: 30
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: d0273ce618fc1494a9f08908f8869294, type: 3}
+        db: -26
+        cents: -150
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 23.132
+          - 81.881
+          - 162.076
+          - 408.16
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.678
+          - -0.369
+          - -0.228
+          - -0.147
+          - 0
+          - 0
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 609.121
+          - 1500
+          - 1800
+          y:
+          - -201
+          - -38
+          - 20
+          - 20
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: c8a5c10602c883346840d4bbdc78dbb1, type: 3}
+        db: -26
+        cents: -30
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 23.132
+          - 81.881
+          - 162.076
+          - 408.16
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.678
+          - -0.369
+          - -0.228
+          - -0.147
+          - 0
+          - 0
+        - by: speed
+          what: 1
+          x:
+          - 0
+          - 609.121
+          - 1500
+          - 1800
+          y:
+          - -201
+          - -38
+          - 20
+          - 20
+  - key: Play_PlayerIonThrustRelease
+    by: 
+    at:
+    - 0
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 6830352e235b4b344b20b8915dd70a88, type: 3}
+        - {fileID: 8300000, guid: db83c16841a799640b35d3c8f062b090, type: 3}
+        - {fileID: 8300000, guid: ba9fb4fceb6eeca49ad6b656a304dc32, type: 3}
+        - {fileID: 8300000, guid: c805c9c3dbd6df248b52d1e69c0062d5, type: 3}
+        - {fileID: 8300000, guid: 8a2925821efaf5f48b2866a9be3629d2, type: 3}
+        - {fileID: 8300000, guid: 5889f00548e5e06418224bac32cbd371, type: 3}
+        db: -29
+        cents: 0
+        curves: []
+  - key: Play_Player_IonThrust_Loop
+    by: 
+    at:
+    - 0
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: ac59bccf2fb7972499b9371e3255ec66, type: 3}
+        - {fileID: 8300000, guid: e179a8e3f126a564aa8c0f1895be9a6e, type: 3}
+        - {fileID: 8300000, guid: 5cca87bc861788f429d699474159530a, type: 3}
+        - {fileID: 8300000, guid: a4bfa04d057e5b441b4b24893c3379a9, type: 3}
+        - {fileID: 8300000, guid: e855f20d3c49d364c9fa7967df0e43ac, type: 3}
+        - {fileID: 8300000, guid: 616b0af379988ca46a44f34866c4333b, type: 3}
+        db: -29
+        cents: 0
+        curves: []
+  - key: Play_Player_HeadCollide
+    by: 
+    at:
+    - 0
+    far: 30
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: c74582ffae89647489202319f7893fde, type: 3}
+        - {fileID: 8300000, guid: 1b02048345f1d2a428089946e1adbe67, type: 3}
+        - {fileID: 8300000, guid: e3f8ce5295770c849968571dae839ba9, type: 3}
+        - {fileID: 8300000, guid: a4d7d7348514864419da69738d3ab575, type: 3}
+        - {fileID: 8300000, guid: c14bea0fdaaa6a940b18786779c7661c, type: 3}
+        - {fileID: 8300000, guid: 8a648b84c8da2934e9cb95f0e80ffa70, type: 3}
+        db: -16
+        cents: 0
+        curves:
+        - by: head
+          what: 0
+          x:
+          - 0
+          - 76.516
+          - 243.922
+          - 1000
+          y:
+          - -0.877
+          - -0.541
+          - -0.309
+          - 0
+  - key: Play_Player_BodyCollide
+    by: 
+    at:
+    - 0
+    far: 30
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 523b2cb73ec37894e8cffd23d0fae1cc, type: 3}
+        - {fileID: 8300000, guid: d775f28cccb7843429aa609fef6b42ae, type: 3}
+        - {fileID: 8300000, guid: 971922bd0a3c3d1468f698412860ac78, type: 3}
+        - {fileID: 8300000, guid: 8298a8f405c403b499c66cb5fb9fc7cb, type: 3}
+        - {fileID: 8300000, guid: 610c9a3642a6eb14c98160ecad32c8cd, type: 3}
+        - {fileID: 8300000, guid: 13b15974ce226fe41bf42ff3edddfd7a, type: 3}
+        db: -25
+        cents: 0
+        curves:
+        - by: body
+          what: 0
+          x:
+          - 0
+          - 86.735
+          - 142.007
+          - 235.104
+          - 386.054
+          - 1000
+          y:
+          - -1
+          - -0.805
+          - -0.541
+          - -0.281
+          - -0.078
+          - 0
+  - key: Play_PlayerGrabGeo
+    by: 
+    at:
+    - 0
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: f0a0b2f6a8d12d344ae905e2ef7ea566, type: 3}
+        - {fileID: 8300000, guid: d802d7775a6b44745ab46c3f867b7d1c, type: 3}
+        - {fileID: 8300000, guid: c2b7b631f90aa484ca6cc7d4061bd079, type: 3}
+        - {fileID: 8300000, guid: 9fe28424ab695eb40a32fd63b660fef2, type: 3}
+        - {fileID: 8300000, guid: c9ab2af9bf2a40b49b278ed77b33a5bf, type: 3}
+        - {fileID: 8300000, guid: a9ca8eb323d1bb14d92c82b6faab77a9, type: 3}
+        - {fileID: 8300000, guid: f4779d924496c524794cb3ee41022df4, type: 3}
+        - {fileID: 8300000, guid: 275a84357820a6846863952c6d9b138a, type: 3}
+        db: -8
+        cents: 0
+        curves:
+        - by: impulse
+          what: 0
+          x:
+          - 0
+          - 302.397
+          - 2000
+          y:
+          - -0.5
+          - 0
+          - 0
+  - key: Play_Player_Slide_Brake
+    by: 
+    at:
+    - 0
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: ae0e660a4e194b549ba97de1f8840f3b, type: 3}
+        db: -17
+        cents: 0
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 204.545
+          - 229.091
+          - 599.341
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.796
+          - -0.748
+          - -0.126
+          - 0
+          - 0
+  - key: Play_UI_GripBroken
+    by: 
+    at:
+    - 0
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 6e916731a9f03a54e9d252edb131aa0c, type: 3}
+        db: -13
+        cents: 0
+        curves: []
+  - key: Play_Player_Conveyor_Rail_Loop
+    by: 
+    at:
+    - 0
+    far: 30
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: f3b99829f696b384591f40e86a74e177, type: 3}
+        db: -16
+        cents: -920
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 152.727
+          - 208.636
+          - 599.341
+          - 1500
+          - 1800
+          y:
+          - -0.603
+          - -0.477
+          - -0.388
+          - -0.126
+          - 0
+          - 0
+      - clips:
+        - {fileID: 8300000, guid: 6babc8e150f2a9844b8008b971a802a5, type: 3}
+        db: -16
+        cents: 530
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 152.727
+          - 208.636
+          - 599.341
+          - 1500
+          - 1800
+          y:
+          - -0.603
+          - -0.477
+          - -0.388
+          - -0.126
+          - 0
+          - 0
+  - key: Play_Player_HandSlide_Rail
+    by: 
+    at:
+    - 0
+    far: 50
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 60585f7170177c440b22e335226c4636, type: 3}
+        - {fileID: 8300000, guid: 7e2d77756bb15c846a5f7ca383bbe9c7, type: 3}
+        db: -7
+        cents: 0
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 83.191
+          - 157.999
+          - 217.204
+          - 601.958
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.857
+          - -0.543
+          - -0.413
+          - -0.124
+          - 0
+          - 0
+      - clips:
+        - {fileID: 8300000, guid: d25f9ee7dccb9014bbc574696c0bf0fd, type: 3}
+        - {fileID: 8300000, guid: 1d19ca029270d5346aa83072f6e2e3f6, type: 3}
+        db: -12
+        cents: 0
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 83.191
+          - 157.999
+          - 217.204
+          - 601.958
+          - 1500
+          - 1800
+          y:
+          - -1
+          - -0.857
+          - -0.543
+          - -0.413
+          - -0.124
+          - 0
+          - 0
+  - key: Play_Player_Conveyor_Rail_Start
+    by: 
+    at:
+    - 0
+    far: 30
+    states:
+    - layers:
+      - clips:
+        - {fileID: 8300000, guid: 409b62ee95801fe408b81a9d960b0c56, type: 3}
+        - {fileID: 8300000, guid: cafdb8e8ef822d7478df0fec4fd8187d, type: 3}
+        - {fileID: 8300000, guid: f1173742c9cacf843948d66d1a1a1485, type: 3}
+        - {fileID: 8300000, guid: 8107049582a81854ba781c8484ca14de, type: 3}
+        db: -16
+        cents: 0
+        curves:
+        - by: speed
+          what: 0
+          x:
+          - 0
+          - 152.727
+          - 208.636
+          - 599.341
+          - 1500
+          - 1800
+          y:
+          - -0.603
+          - -0.477
+          - -0.388
+          - -0.126
+          - 0
+          - 0
+  feels:
+  - name: Alert
+    t:
+    - 0
+    - 0.2489
+    - 0.2497
+    - 0.4993
+    - 0.5002
+    - 0.7502
+    - 0.7507
+    - 0.9985
+    - 0.9998
+    - 1.2491
+    v:
+    - 0.5143
+    - 0.5212
+    - 0.0038
+    - 0.0021
+    - 0.5281
+    - 0.535
+    - 0.0107
+    - 0.0047
+    - 0.549
+    - 0.0158
+  - name: CoreOnTouch
+    t:
+    - 0
+    - 0.25
+    - 2
+    v:
+    - 4
+    - 1
+    - 5
+  - name: CoreOnTouchPing
+    t:
+    - 0
+    - 1
+    v:
+    - 0.2
+    - 0.2
+  - name: ForceRelease
+    t:
+    - 0
+    - 0.5
+    v:
+    - 0.5
+    - 0
+  - name: Generic
+    t:
+    - 0.0032
+    - 0.5
+    v:
+    - 0.25
+    - 0
+  - name: Grab
+    t:
+    - 0.06
+    - 0.1
+    v:
+    - 0.2
+    - 0
+  - name: Grind
+    t:
+    - 0
+    - 0.2
+    - 0.25
+    v:
+    - 0.35
+    - 0.35
+    - 0
+  - name: Heartbeat
+    t:
+    - 0
+    - 0.25
+    - 1
+    v:
+    - 15
+    - 0.25
+    - 0.25
+  - name: Grenade_Throw
+    t:
+    - 0
+    - 0.001
+    - 0.022
+    - 0.023
+    - 0.08
+    - 0.093
+    - 0.105
+    - 0.12
+    - 0.169
+    - 0.197
+    - 0.215
+    - 0.217
+    - 0.245
+    - 0.263
+    - 0.268
+    - 0.293
+    - 0.311
+    - 0.315
+    - 0.341
+    - 0.359
+    - 0.36
+    - 0.3655
+    v:
+    - 0.0006
+    - 0.0006
+    - 0.2926
+    - 1
+    - 0.9727
+    - 0.7582
+    - 1
+    - 0.6473
+    - 0.4436
+    - 0.4868
+    - 0.2484
+    - 0.4916
+    - 0.4697
+    - 0.2061
+    - 0.4844
+    - 0.486
+    - 0.2426
+    - 0.492
+    - 0.4457
+    - 0.2173
+    - 0.4892
+    - 0.4835
+  - name: Grenade_Impulse_Explosion
+    t:
+    - 0
+    - 0.001
+    - 0.041
+    - 0.06
+    - 0.073
+    - 0.108
+    - 0.134
+    - 0.155
+    - 0.166
+    - 0.181
+    - 0.207
+    - 0.208
+    - 0.243
+    - 0.267
+    - 0.295
+    - 0.33
+    - 0.333
+    - 0.366
+    - 0.378
+    - 0.405
+    - 0.425
+    - 0.453
+    - 0.464
+    - 0.485
+    - 0.53
+    - 0.541
+    - 0.584
+    - 0.597
+    - 0.62
+    - 0.648
+    - 0.68
+    - 0.707
+    - 0.7509
+    v:
+    - 0.0122
+    - 0.0122
+    - 0.0128
+    - 0.2074
+    - 0.719
+    - 0.3222
+    - 0.9495
+    - 0.6869
+    - 0.9902
+    - 0.9466
+    - 0.532
+    - 0.7763
+    - 0.336
+    - 0.2487
+    - 0.6833
+    - 0.265
+    - 0.5813
+    - 0.2384
+    - 0.5742
+    - 0.3431
+    - 0.3641
+    - 0.3425
+    - 0.5259
+    - 0.3316
+    - 0.1716
+    - 0.6096
+    - 0.204
+    - 0.4172
+    - 0.2165
+    - 0.4201
+    - 0.2017
+    - 0.3863
+    - 0.0249
+  - name: Haptic_KeyRelease1
+    t:
+    - 0
+    - 0.001
+    - 0.003
+    - 0.004
+    - 0.0053
+    - 0.0063
+    - 0.0073
+    - 0.0093
+    - 0.0103
+    - 0.0133
+    - 0.0143
+    - 0.0163
+    - 0.0173
+    - 0.0193
+    - 0.0203
+    - 0.0213
+    - 0.0223
+    - 0.0236
+    - 0.0246
+    - 0.0256
+    - 0.0266
+    - 0.0286
+    - 0.0296
+    - 0.0306
+    - 0.0316
+    - 0.0326
+    - 0.0336
+    - 0.0346
+    - 0.0366
+    - 0.0384
+    - 0.0394
+    - 0.0404
+    - 0.0414
+    - 0.0424
+    - 0.045
+    - 0.047
+    - 0.048
+    - 0.05
+    - 0.053
+    - 0.054
+    - 0.0559
+    v:
+    - 0.0106
+    - 0.0106
+    - 0.0109
+    - 0.0328
+    - 0.3896
+    - 0.4135
+    - 0.4089
+    - 0.3682
+    - 0.3491
+    - 0.2995
+    - 0.2842
+    - 0.2558
+    - 0.2438
+    - 0.2176
+    - 0.2091
+    - 0.3222
+    - 0.3652
+    - 0.1661
+    - 0.1661
+    - 0.3859
+    - 0.3841
+    - 0.2636
+    - 0.2636
+    - 0.2413
+    - 0.2078
+    - 0.3155
+    - 0.2807
+    - 0.2487
+    - 0.1915
+    - 0.2952
+    - 0.2726
+    - 0.2517
+    - 0.2329
+    - 0.2166
+    - 0.5383
+    - 0.5063
+    - 0.4882
+    - 0.4476
+    - 0.3917
+    - 0.3744
+    - 0.3423
+  - name: Tether_PullOut
+    t:
+    - 0
+    - 0.001
+    - 0.021
+    - 0.025
+    - 0.044
+    - 0.046
+    - 0.051
+    - 0.053
+    - 0.058
+    - 0.059
+    - 0.08
+    - 0.085
+    - 0.086
+    - 0.109
+    - 0.13
+    - 0.132
+    - 0.142
+    - 0.173
+    - 0.177
+    - 0.195
+    - 0.232
+    - 0.233
+    - 0.268
+    - 0.276
+    - 0.294
+    - 0.299
+    - 0.303
+    - 0.318
+    - 0.334
+    - 0.352
+    - 0.366
+    - 0.369
+    - 0.403
+    - 0.438
+    - 0.442
+    - 0.47
+    - 0.508
+    - 0.511
+    - 0.624
+    - 0.736
+    - 0.9981
+    v:
+    - 0
+    - 0
+    - 0.0038
+    - 0.0316
+    - 0.0154
+    - 0.072
+    - 0.0647
+    - 0.1755
+    - 0.1544
+    - 0.1735
+    - 0.0848
+    - 0.0711
+    - 0.0939
+    - 0.043
+    - 0.0207
+    - 0.0412
+    - 0.029
+    - 0.0106
+    - 0.022
+    - 0.0127
+    - 0.008
+    - 0.0169
+    - 0.0051
+    - 0.0119
+    - 0.0064
+    - 0.0247
+    - 0.0885
+    - 0.0566
+    - 0.0316
+    - 0.0158
+    - 0.0095
+    - 0.0203
+    - 0.0067
+    - 0.0045
+    - 0.0073
+    - 0.0026
+    - 0.0014
+    - 0.0053
+    - 0.0006
+    - 0.0008
+    - 0
+  - name: LightSwitch3
+    t:
+    - 0
+    - 0.001
+    - 0.003
+    - 0.004
+    - 0.006
+    - 0.007
+    - 0.008
+    - 0.009
+    - 0.01
+    - 0.015
+    - 0.02
+    - 0.024
+    - 0.027
+    - 0.032
+    - 0.035
+    - 0.04
+    - 0.048
+    - 0.056
+    - 0.063
+    - 0.073
+    - 0.08
+    - 0.095
+    - 0.106
+    - 0.108
+    - 0.115
+    - 0.117
+    - 0.12
+    - 0.121
+    - 0.123
+    - 0.128
+    - 0.139
+    - 0.147
+    - 0.153
+    - 0.162
+    - 0.173
+    - 0.189
+    - 0.209
+    - 0.246
+    - 0.325
+    - 0.33
+    - 0.416
+    v:
+    - 0.0001
+    - 0.0001
+    - 0.0008
+    - 0.0377
+    - 0.041
+    - 0.2058
+    - 0.3055
+    - 0.7179
+    - 0.7179
+    - 0.5924
+    - 0.4783
+    - 0.4027
+    - 0.353
+    - 0.2824
+    - 0.2474
+    - 0.1986
+    - 0.1395
+    - 0.0984
+    - 0.0729
+    - 0.0477
+    - 0.0356
+    - 0.0195
+    - 0.0132
+    - 0.0328
+    - 0.0264
+    - 0.0478
+    - 0.0463
+    - 0.1152
+    - 0.1178
+    - 0.0978
+    - 0.0642
+    - 0.0465
+    - 0.0364
+    - 0.0255
+    - 0.0162
+    - 0.0084
+    - 0.0041
+    - 0.0014
+    - 0.0003
+    - 0.0006
+    - 0.0002

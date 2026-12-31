@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_VFX_ACEntranceBillboard_Away
+  m_Shader: {fileID: 4800000, guid: 569fd4fc80c2f0f45979136d09e93a75, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S5:
+        m_Texture: {fileID: 2800000, guid: ca702d10a06ef3a4a9923fedc5863986, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S6:
+        m_Texture: {fileID: 2800000, guid: c670105c0aaf6f24cb313ab6d6d97a8c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.367518, g: 0, b: 0.595486, a: 0}
+    - _M1: {r: 0.589703, g: 0.322834, b: 0.697917, a: 1}
+    - _M2: {r: 2, g: 0, b: 0, a: 0}
+    - _M3: {r: 0, g: 0, b: 0, a: 0}
+    - _M4: {r: 250, g: 250, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

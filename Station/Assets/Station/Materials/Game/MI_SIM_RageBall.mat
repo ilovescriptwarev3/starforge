@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_SIM_RageBall
+  m_Shader: {fileID: 4800000, guid: 0181dd4ba1b297849b6c43d2da017c49, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S5:
+        m_Texture: {fileID: 2800000, guid: c4d02a17a7e057f499a2cd56c391edf5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S6:
+        m_Texture: {fileID: 2800000, guid: e560e57ac2965484a9d4a74f2d47bbba, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.25, g: 0.25, b: 2, a: 0}
+    - _M1: {r: 16, g: 4, b: 700, a: -0.0016667}
+    - _M2: {r: 100, g: 0.0025, b: 1, a: 1}
+    - _M3: {r: 0, g: 0, b: 0, a: 0}
+    - _M4: {r: 1, g: 0, b: 0, a: 0}
+    - _M5: {r: 0, g: 1, b: 0, a: 0}
+    - _M6: {r: 0, g: 0, b: 1, a: 0.2}
+    - _M7: {r: 0, g: 1, b: 0.984314, a: 2}
+    - _M8: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

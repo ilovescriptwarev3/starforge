@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_TreesCrystal_01
+  m_Shader: {fileID: 4800000, guid: 5fbfeb7b6d8794e4a9e0f19ce60fd686, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S15:
+        m_Texture: {fileID: 2800000, guid: d27efcfd58075654b8db62fb22b13eb5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S16:
+        m_Texture: {fileID: 2800000, guid: d27efcfd58075654b8db62fb22b13eb5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S17:
+        m_Texture: {fileID: 2800000, guid: 6fcbea26c5c53584d86ce15d184493fc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S18:
+        m_Texture: {fileID: 8900000, guid: 005f1e5f441f16f4e9e3a4c56b11bf7d, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.05, g: 0.025, b: 3, a: 3}
+    - _M1: {r: 0.2, g: 7.368424, b: 0, a: 0}
+    - _M10: {r: 0.286458, g: 0.013509, b: 0.131787, a: 0.266732}
+    - _M11: {r: 1, g: 0.147027, b: 0.516648, a: 0}
+    - _M2: {r: 0.033299, g: 1, b: 0.610558, a: 62339.516}
+    - _M3: {r: 0.6, g: 0.6, b: 0.075, a: 0}
+    - _M4: {r: 1, g: 0.147027, b: 0.516648, a: 0}
+    - _M5: {r: 0.286458, g: 0.013509, b: 0.131787, a: 0}
+    - _M6: {r: 1, g: 1, b: 1, a: 16}
+    - _M7: {r: 1, g: 0, b: 0, a: 0}
+    - _M8: {r: 0, g: 0, b: 0, a: 0}
+    - _M9: {r: -0.05, g: 1, b: 0.147027, a: 0.516648}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

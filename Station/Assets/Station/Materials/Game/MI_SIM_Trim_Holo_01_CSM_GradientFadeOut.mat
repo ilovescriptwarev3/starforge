@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_SIM_Trim_Holo_01_CSM_GradientFadeOut
+  m_Shader: {fileID: 4800000, guid: 09372c9ff1587344784cf37ba239ed3f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S10:
+        m_Texture: {fileID: 2800000, guid: 30bd85a882bd8994a8993e49953e9192, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S5:
+        m_Texture: {fileID: 2800000, guid: be6ad6ebd02d1684a9b309a609a90ce9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S6:
+        m_Texture: {fileID: 2800000, guid: 7da3af7bacb270343a82d61ef9d44cc1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S7:
+        m_Texture: {fileID: 2800000, guid: a005bcf742dcf344a8cde1a7d4d826da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S8:
+        m_Texture: {fileID: 2800000, guid: 79c66e17153bcc6409cad93924c8a769, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _S9:
+        m_Texture: {fileID: 2800000, guid: 5ee3c3f99ac35264a9c27a7e4d0d0b3f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    - _Fade: 1
+    m_Colors:
+    - _M0: {r: 100, g: 0.01, b: 0.01, a: 0}
+    - _M1: {r: 1, g: 1, b: 0, a: 0}
+    - _M2: {r: 0.1, g: 0.5, b: 700, a: -0.0016667}
+    - _M3: {r: 100, g: 0.0025, b: 1, a: 1}
+    - _M4: {r: 0, g: 0, b: 0.5, a: 0}
+    - _M5: {r: 0.3652305, g: 0.403476, b: 0.4193995, a: 0.5}
+    - _M6: {r: 1, g: 0, b: 0.184314, a: 8}
+    - _M7: {r: 1, g: 0, b: 16, a: 1}
+    - _M8: {r: 10, g: 1, b: 20, a: 1}
+    - _M9: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

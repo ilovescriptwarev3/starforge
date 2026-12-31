@@ -1,0 +1,498 @@
+{
+"items": [
+{
+"id": "ColorPresetDefault",
+"slot": 8,
+"quest": "",
+"name": "Boot Up Basic",
+"icon": "",
+"index": 0,
+"colors": [
+"#545454",
+"#BCBCBC",
+"#BCBCBC",
+"#00FFFD"
+]
+},
+{
+"id": "ColorPreset01",
+"slot": 8,
+"quest": "",
+"name": "RAM Red",
+"icon": "",
+"index": 0,
+"colors": [
+"#FF0000",
+"#680000",
+"#680000",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset02",
+"slot": 8,
+"quest": "",
+"name": "Gigabyte Green",
+"icon": "",
+"index": 0,
+"colors": [
+"#00DD00",
+"#006500",
+"#006500",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset03",
+"slot": 8,
+"quest": "",
+"name": "Binary Blue",
+"icon": "",
+"index": 0,
+"colors": [
+"#0055FF",
+"#002560",
+"#002560",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPresetKaijuTeam",
+"slot": 8,
+"quest": "",
+"name": "Kaiju!",
+"icon": "",
+"index": 0,
+"colors": [
+"#FF78DC",
+"#A5A5A5",
+"#A5A5A5",
+"#00FFFD"
+]
+},
+{
+"id": "EyesBlink",
+"slot": 4,
+"quest": "",
+"name": "Capsule",
+"icon": "T_Thumbnail_EyesBlink",
+"index": 0,
+"colors": []
+},
+{
+"id": "PatternDefault",
+"slot": 3,
+"quest": "",
+"name": "Default",
+"icon": "T_Thumbnail_PatternDefault",
+"index": 0,
+"colors": []
+},
+{
+"id": "TeamPixelPunks",
+"slot": 18,
+"quest": "",
+"name": "Pixel Punks",
+"icon": "TeamLogo_09",
+"index": 9,
+"colors": [
+"#FE29E1",
+"#FFDB13",
+"#FFDB13"
+]
+},
+{
+"id": "TeamKawaiiKaiju",
+"slot": 18,
+"quest": "",
+"name": "Kaiju!",
+"icon": "TeamLogo_16",
+"index": 16,
+"colors": [
+"#FF78DC",
+"#A5A5A5",
+"#A5A5A5"
+]
+},
+{
+"id": "TeamRustRunners",
+"slot": 18,
+"quest": "",
+"name": "Rust Runners",
+"icon": "TeamLogo_02",
+"index": 2,
+"colors": [
+"#E88D37",
+"#64222A",
+"#64222A"
+]
+},
+{
+"id": "ColorPreset08",
+"slot": 8,
+"quest": "",
+"name": "Rust Runners",
+"icon": "",
+"index": 0,
+"colors": [
+"#E88D37",
+"#65222A",
+"#65222A",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset11",
+"slot": 8,
+"quest": "",
+"name": "Pixel Punks",
+"icon": "",
+"index": 0,
+"colors": [
+"#FE29E1",
+"#FFDB13",
+"#FFDB13",
+"#00FFFE"
+]
+},
+{
+"id": "WearableShoulderDefault",
+"slot": 20,
+"quest": "",
+"name": "Default",
+"icon": "T_Thumbnail_WearableShoulderDefault",
+"index": 0,
+"colors": []
+},
+{
+"id": "HeartBallPatternDefault",
+"slot": 6,
+"quest": "",
+"name": "Default",
+"icon": "T_Thumbnail_HeartballPatternDefault",
+"index": 0,
+"colors": []
+},
+{
+"id": "HeartBallPatternRustGutHacked",
+"slot": 6,
+"quest": "",
+"name": "Hacked",
+"icon": "",
+"index": 1,
+"colors": []
+},
+{
+"id": "HeartBallMeshDefault",
+"slot": 25,
+"quest": "",
+"name": "Default",
+"icon": "T_Thumbnail_HeartballPatternDefault",
+"index": 0,
+"colors": []
+},
+{
+"id": "TeamStorm",
+"slot": 18,
+"quest": "",
+"name": "Storm",
+"icon": "TeamLogo_07",
+"index": 7,
+"colors": [
+"#41A5E2",
+"#45F267",
+"#45F267"
+]
+},
+{
+"id": "ColorPresetStormTeamColor",
+"slot": 8,
+"quest": "",
+"name": "Storm Team Color",
+"icon": "",
+"index": 0,
+"colors": [
+"#41A5E2",
+"#45F267",
+"#45F267",
+"#00FFFD"
+]
+},
+{
+"id": "TeamCuttlefish",
+"slot": 18,
+"quest": "",
+"name": "Cuttlefish",
+"icon": "TeamLogo_06",
+"index": 6,
+"colors": [
+"#BB3DFF",
+"#0037FF",
+"#0037FF"
+]
+},
+{
+"id": "ColorPresetTeamCuttlefish",
+"slot": 8,
+"quest": "",
+"name": "Cuttlefish",
+"icon": "",
+"index": 0,
+"colors": [
+"#BB3DFF",
+"#0037FF",
+"#0037FF",
+"#00FFFD"
+]
+},
+{
+"id": "EyesBlinkB",
+"slot": 4,
+"quest": "Master_FTUE_Tutorial",
+"name": "Oval",
+"icon": "T_Thumbnail_EyesBlinkB",
+"index": 1,
+"colors": []
+},
+{
+"id": "EyesBlinkC",
+"slot": 4,
+"quest": "Master_FTUE_Tutorial",
+"name": "Hexagon",
+"icon": "T_Thumbnail_EyesBlinkC",
+"index": 2,
+"colors": []
+},
+{
+"id": "EyesBlinkD",
+"slot": 4,
+"quest": "Master_FTUE_Tutorial",
+"name": "Triangle",
+"icon": "T_Thumbnail_EyesBlinkD",
+"index": 3,
+"colors": []
+},
+{
+"id": "ColorPreset04",
+"slot": 8,
+"quest": "Master_FTUE_Tutorial",
+"name": "Widget White",
+"icon": "",
+"index": 0,
+"colors": [
+"#E8E8E8",
+"#6F7889",
+"#6F7889",
+"#00FFFD"
+]
+},
+{
+"id": "ColorPreset05",
+"slot": 8,
+"quest": "Master_FTUE_Tutorial",
+"name": "Yottabyte Yellow",
+"icon": "",
+"index": 0,
+"colors": [
+"#FFCE00",
+"#BF7A00",
+"#BF7A00",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset06",
+"slot": 8,
+"quest": "Master_FTUE_Tutorial",
+"name": "Proxy Purple",
+"icon": "",
+"index": 0,
+"colors": [
+"#8800FF",
+"#4100A7",
+"#4200A7",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset07",
+"slot": 8,
+"quest": "Master_FTUE_Tutorial",
+"name": "OpCode Orange",
+"icon": "",
+"index": 0,
+"colors": [
+"#FF7F00",
+"#8B3E00",
+"#8B3E00",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset10",
+"slot": 8,
+"quest": "Master_TKB_Tackleball1",
+"name": "Circuit Samurais",
+"icon": "",
+"index": 0,
+"colors": [
+"#1A9599",
+"#EC4605",
+"#EC4605",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset09",
+"slot": 8,
+"quest": "Master_TKB_Tackleball1",
+"name": "Ceres Cobs",
+"icon": "",
+"index": 0,
+"colors": [
+"#468910",
+"#FED836",
+"#FED836",
+"#00FFFE"
+]
+},
+{
+"id": "TeamCeresCobs",
+"slot": 18,
+"quest": "Master_TKB_Tackleball1",
+"name": "Ceres Cobs",
+"icon": "TeamLogo_05",
+"index": 5,
+"colors": [
+"#468910",
+"#FED836",
+"#FED836"
+]
+},
+{
+"id": "TeamSamurais",
+"slot": 18,
+"quest": "Master_TKB_Tackleball1",
+"name": "Samurais",
+"icon": "TeamLogo_08",
+"index": 8,
+"colors": [
+"#1A9599",
+"#EC4605",
+"#EC4605"
+]
+},
+{
+"id": "TeamPredators",
+"slot": 18,
+"quest": "Master_Predator",
+"name": "Predators",
+"icon": "TeamLogo_10",
+"index": 10,
+"colors": [
+"#849099",
+"#BC3537",
+"#BC3537"
+]
+},
+{
+"id": "ColorPreset12",
+"slot": 8,
+"quest": "Master_Predator",
+"name": "Ironclad Predators",
+"icon": "",
+"index": 0,
+"colors": [
+"#E52C2F",
+"#849099",
+"#849099",
+"#00FFFE"
+]
+},
+{
+"id": "TeamExcelsior",
+"slot": 18,
+"quest": "Master_Excelsior",
+"name": "Excelsior",
+"icon": "TeamLogo_01",
+"index": 1,
+"colors": [
+"#3A2986",
+"#6EEDFF",
+"#6EEDFF"
+]
+},
+{
+"id": "ColorPreset13",
+"slot": 8,
+"quest": "Master_Excelsior",
+"name": "Excelsior",
+"icon": "",
+"index": 0,
+"colors": [
+"#3A2986",
+"#6EEDFF",
+"#6EEDFF",
+"#00FFFE"
+]
+},
+{
+"id": "ColorPreset17",
+"slot": 8,
+"quest": "Master_CLB_Golf1",
+"name": "Club Member",
+"icon": "",
+"index": 0,
+"colors": [
+"#35CCF0",
+"#0B8843",
+"#0B8843",
+"#00FFFE"
+]
+}
+],
+"pay": [
+{
+"quest": "Master_FTUE_Tutorial",
+"driftium": 200
+},
+{
+"quest": "Master_TKB_Tackleball1",
+"driftium": 200
+},
+{
+"quest": "Master_TKB_Tackleball2",
+"driftium": 200
+},
+{
+"quest": "Master_Predator",
+"driftium": 0
+},
+{
+"quest": "Master_Excelsior",
+"driftium": 0
+},
+{
+"quest": "Master_PKR_Intro",
+"driftium": 200
+},
+{
+"quest": "Master_PKR_GrabClimb",
+"driftium": 200
+},
+{
+"quest": "Master_CLB_Golf1",
+"driftium": 200
+},
+{
+"quest": "Master_CLB_Golf2",
+"driftium": 200
+}
+],
+"worn": [
+"ColorPresetDefault",
+"EyesBlink",
+"PatternDefault",
+"HeartBallMeshDefault"
+]
+}

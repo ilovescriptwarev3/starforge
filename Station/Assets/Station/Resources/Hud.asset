@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11070fdc03c439d42a4c9d40f669389e, type: 3}
+  m_Name: Hud
+  m_EditorClassIdentifier: Assembly-CSharp::HudParts
+  brackets: {fileID: 4300000, guid: a713f6c1dc8be5843bb71e2eaded83f3, type: 2}
+  quad: {fileID: 4300000, guid: d4a3d92ad6af31b46bc9b608ff23af4c, type: 2}
+  sphere: {fileID: 4300000, guid: c2dbce38f2777bf4a81f9fa17ccc8ce0, type: 2}
+  flat: {fileID: 2100000, guid: 404b5866629d91d44a2ee0d942fdbad2, type: 2}
+  flat2: {fileID: 2100000, guid: cf3336b6452778d4d848e15daa44e7d9, type: 2}
+  letters: {fileID: 2100000, guid: f772e51e86a22b24291635473a5aba66, type: 2}
+  arrow: {fileID: 2100000, guid: 18ba26083561d6a489b2925807642793, type: 2}
+  glow: {fileID: 2100000, guid: 644b371f7a2bf8543a7578ecdbff408b, type: 2}
+  font: {fileID: 12800000, guid: a97eb55acdffaa5428a5525bb27214f9, type: 3}

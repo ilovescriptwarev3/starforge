@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MI_VFX_SCR_GateStates01a
+  m_Shader: {fileID: 4800000, guid: 2134166034b2b0042a2214a98574ddf0, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _S5:
+        m_Texture: {fileID: 2800000, guid: ef92025269e94eb499a7dd1cd7c13d43, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 2
+    m_Colors:
+    - _M0: {r: 0.0351027, g: 0, b: 0.046875, a: 0}
+    - _M1: {r: 0.015625, g: 0.0042318, b: 0.0146165, a: 2}
+    - _M2: {r: 3, g: 0.3854167, b: 0, a: 0.0253425}
+    - _M3: {r: 0.125, g: 0, b: 0.010444, a: 0}
+    - _M4: {r: 0.0069668, g: 0.3854167, b: 0, a: 0}
+    - _M5: {r: 0.0159604, g: 0.1041667, b: 0, a: -1}
+    - _M6: {r: 0, g: 0, b: 0, a: 0}
+    - _M7: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

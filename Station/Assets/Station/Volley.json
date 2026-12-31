@@ -1,0 +1,622 @@
+{
+ "courts": [
+  {
+   "name": "Court1",
+   "pos": [
+    -230.3974,
+    180.9401,
+    106.0
+   ],
+   "rot": [
+    0.612372,
+    0.353553,
+    -0.612372,
+    0.353553
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "ballOnly": [
+    "VOLLEY|Court1|NetBallBlocker",
+    "VOLLEY|Court1|BlueTee",
+    "VOLLEY|Court1|RedTee"
+   ],
+   "tees": [
+    "VOLLEY|Court1|BlueTee",
+    "VOLLEY|Court1|RedTee"
+   ],
+   "blue": [
+    -223.7284,
+    189.3876,
+    101.5974
+   ],
+   "red": [
+    -233.9637,
+    170.6831,
+    110.4096
+   ],
+   "resets": [
+    {
+     "pos": [
+      -228.8579,
+      186.3631,
+      106.0
+     ],
+     "rot": [
+      0.866025,
+      0.5,
+      0.0,
+      -0.0
+     ],
+     "half": [
+      5.4926,
+      1.28,
+      4.6057
+     ]
+    },
+    {
+     "pos": [
+      -234.3354,
+      176.8651,
+      106.0
+     ],
+     "rot": [
+      -0.0,
+      -0.0,
+      0.866025,
+      -0.5
+     ],
+     "half": [
+      5.4926,
+      1.28,
+      4.6057
+     ]
+    }
+   ],
+   "ceiling": {
+    "pos": [
+     -220.5046,
+     175.451,
+     106.0
+    ],
+    "rot": [
+     0.612372,
+     0.353553,
+     -0.612372,
+     0.353553
+    ],
+    "half": [
+     6.24,
+     0.08,
+     14.26
+    ]
+   },
+   "lid": {
+    "pos": [
+     -219.9417,
+     175.126,
+     106.0
+    ],
+    "rot": [
+     0.612372,
+     0.353553,
+     -0.612372,
+     0.353553
+    ],
+    "half": [
+     6.7452,
+     0.5509,
+     15.0539
+    ]
+   },
+   "ground": [
+    "VOLLEY|Court1|MainPlayerFloor",
+    "VOLLEY|Court1|PlayerNetBlock"
+   ],
+   "tiles": [
+    "VOLLEY|Court1|Tile1_0_0",
+    "VOLLEY|Court1|Tile1_0_1",
+    "VOLLEY|Court1|Tile1_0_2",
+    "VOLLEY|Court1|Tile1_0_3",
+    "VOLLEY|Court1|Tile1_0_4",
+    "VOLLEY|Court1|Tile1_0_5",
+    "VOLLEY|Court1|Tile1_1_0",
+    "VOLLEY|Court1|Tile1_1_1",
+    "VOLLEY|Court1|Tile1_1_2",
+    "VOLLEY|Court1|Tile1_1_3",
+    "VOLLEY|Court1|Tile1_1_4",
+    "VOLLEY|Court1|Tile1_1_5",
+    "VOLLEY|Court1|Tile1_2_0",
+    "VOLLEY|Court1|Tile1_2_1",
+    "VOLLEY|Court1|Tile1_2_2",
+    "VOLLEY|Court1|Tile1_2_3",
+    "VOLLEY|Court1|Tile1_2_4",
+    "VOLLEY|Court1|Tile1_2_5",
+    "VOLLEY|Court1|Tile1_3_0",
+    "VOLLEY|Court1|Tile1_3_1",
+    "VOLLEY|Court1|Tile1_3_2",
+    "VOLLEY|Court1|Tile1_3_3",
+    "VOLLEY|Court1|Tile1_3_4",
+    "VOLLEY|Court1|Tile1_3_5",
+    "VOLLEY|Court1|Tile1_4_0",
+    "VOLLEY|Court1|Tile1_4_1",
+    "VOLLEY|Court1|Tile1_4_2",
+    "VOLLEY|Court1|Tile1_4_3",
+    "VOLLEY|Court1|Tile1_4_4",
+    "VOLLEY|Court1|Tile1_4_5",
+    "VOLLEY|Court1|Tile1_5_0",
+    "VOLLEY|Court1|Tile1_5_1",
+    "VOLLEY|Court1|Tile1_5_2",
+    "VOLLEY|Court1|Tile1_5_3",
+    "VOLLEY|Court1|Tile1_5_4",
+    "VOLLEY|Court1|Tile1_5_5",
+    "VOLLEY|Court1|Tile1_6_0",
+    "VOLLEY|Court1|Tile1_6_1",
+    "VOLLEY|Court1|Tile1_6_2",
+    "VOLLEY|Court1|Tile1_6_3",
+    "VOLLEY|Court1|Tile1_6_4",
+    "VOLLEY|Court1|Tile1_6_5",
+    "VOLLEY|Court1|Tile2_0_0",
+    "VOLLEY|Court1|Tile2_0_1",
+    "VOLLEY|Court1|Tile2_0_2",
+    "VOLLEY|Court1|Tile2_0_3",
+    "VOLLEY|Court1|Tile2_0_4",
+    "VOLLEY|Court1|Tile2_0_5",
+    "VOLLEY|Court1|Tile2_1_0",
+    "VOLLEY|Court1|Tile2_1_1",
+    "VOLLEY|Court1|Tile2_1_2",
+    "VOLLEY|Court1|Tile2_1_3",
+    "VOLLEY|Court1|Tile2_1_4",
+    "VOLLEY|Court1|Tile2_1_5",
+    "VOLLEY|Court1|Tile2_2_0",
+    "VOLLEY|Court1|Tile2_2_1",
+    "VOLLEY|Court1|Tile2_2_2",
+    "VOLLEY|Court1|Tile2_2_3",
+    "VOLLEY|Court1|Tile2_2_4",
+    "VOLLEY|Court1|Tile2_2_5",
+    "VOLLEY|Court1|Tile2_3_0",
+    "VOLLEY|Court1|Tile2_3_1",
+    "VOLLEY|Court1|Tile2_3_2",
+    "VOLLEY|Court1|Tile2_3_3",
+    "VOLLEY|Court1|Tile2_3_4",
+    "VOLLEY|Court1|Tile2_3_5",
+    "VOLLEY|Court1|Tile2_4_0",
+    "VOLLEY|Court1|Tile2_4_1",
+    "VOLLEY|Court1|Tile2_4_2",
+    "VOLLEY|Court1|Tile2_4_3",
+    "VOLLEY|Court1|Tile2_4_4",
+    "VOLLEY|Court1|Tile2_4_5",
+    "VOLLEY|Court1|Tile2_5_0",
+    "VOLLEY|Court1|Tile2_5_1",
+    "VOLLEY|Court1|Tile2_5_2",
+    "VOLLEY|Court1|Tile2_5_3",
+    "VOLLEY|Court1|Tile2_5_4",
+    "VOLLEY|Court1|Tile2_5_5",
+    "VOLLEY|Court1|Tile2_6_0",
+    "VOLLEY|Court1|Tile2_6_1",
+    "VOLLEY|Court1|Tile2_6_2",
+    "VOLLEY|Court1|Tile2_6_3",
+    "VOLLEY|Court1|Tile2_6_4",
+    "VOLLEY|Court1|Tile2_6_5"
+   ],
+   "flash": [
+    "VOLLEY|Court1|Flash"
+   ],
+   "ball": "VOLLEY|Court1|BALL"
+  },
+  {
+   "name": "Court2",
+   "pos": [
+    -236.4749,
+    170.4135,
+    135.3449
+   ],
+   "rot": [
+    0.800103,
+    0.46194,
+    -0.331414,
+    0.191342
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "ballOnly": [
+    "VOLLEY|Court2|NetBallBlocker",
+    "VOLLEY|Court2|BlueTee",
+    "VOLLEY|Court2|RedTee"
+   ],
+   "tees": [
+    "VOLLEY|Court2|BlueTee",
+    "VOLLEY|Court2|RedTee"
+   ],
+   "blue": [
+    -229.8091,
+    178.8555,
+    139.7627
+   ],
+   "red": [
+    -240.0383,
+    160.1616,
+    130.921
+   ],
+   "resets": [
+    {
+     "pos": [
+      -235.7359,
+      174.45,
+      139.2101
+     ],
+     "rot": [
+      0.800103,
+      0.46194,
+      0.331414,
+      -0.191342
+     ],
+     "half": [
+      5.4926,
+      1.28,
+      4.6057
+     ]
+    },
+    {
+     "pos": [
+      -239.6077,
+      167.7331,
+      131.4573
+     ],
+     "rot": [
+      -0.331414,
+      -0.191342,
+      0.800103,
+      -0.46194
+     ],
+     "half": [
+      5.4926,
+      1.28,
+      4.6057
+     ]
+    }
+   ],
+   "ceiling": {
+    "pos": [
+     -226.6103,
+     164.8755,
+     135.4812
+    ],
+    "rot": [
+     0.800103,
+     0.46194,
+     -0.331414,
+     0.191342
+    ],
+    "half": [
+     6.24,
+     0.08,
+     14.26
+    ]
+   },
+   "lid": {
+    "pos": [
+     -226.0474,
+     164.5505,
+     135.4812
+    ],
+    "rot": [
+     0.800103,
+     0.46194,
+     -0.331414,
+     0.191342
+    ],
+    "half": [
+     6.7452,
+     0.5509,
+     15.0539
+    ]
+   },
+   "ground": [
+    "VOLLEY|Court2|MainPlayerFloor",
+    "VOLLEY|Court2|PlayerNetBlock"
+   ],
+   "tiles": [
+    "VOLLEY|Court2|Tile1_0_0",
+    "VOLLEY|Court2|Tile1_0_1",
+    "VOLLEY|Court2|Tile1_0_2",
+    "VOLLEY|Court2|Tile1_0_3",
+    "VOLLEY|Court2|Tile1_0_4",
+    "VOLLEY|Court2|Tile1_0_5",
+    "VOLLEY|Court2|Tile1_1_0",
+    "VOLLEY|Court2|Tile1_1_1",
+    "VOLLEY|Court2|Tile1_1_2",
+    "VOLLEY|Court2|Tile1_1_3",
+    "VOLLEY|Court2|Tile1_1_4",
+    "VOLLEY|Court2|Tile1_1_5",
+    "VOLLEY|Court2|Tile1_2_0",
+    "VOLLEY|Court2|Tile1_2_1",
+    "VOLLEY|Court2|Tile1_2_2",
+    "VOLLEY|Court2|Tile1_2_3",
+    "VOLLEY|Court2|Tile1_2_4",
+    "VOLLEY|Court2|Tile1_2_5",
+    "VOLLEY|Court2|Tile1_3_0",
+    "VOLLEY|Court2|Tile1_3_1",
+    "VOLLEY|Court2|Tile1_3_2",
+    "VOLLEY|Court2|Tile1_3_3",
+    "VOLLEY|Court2|Tile1_3_4",
+    "VOLLEY|Court2|Tile1_3_5",
+    "VOLLEY|Court2|Tile1_4_0",
+    "VOLLEY|Court2|Tile1_4_1",
+    "VOLLEY|Court2|Tile1_4_2",
+    "VOLLEY|Court2|Tile1_4_3",
+    "VOLLEY|Court2|Tile1_4_4",
+    "VOLLEY|Court2|Tile1_4_5",
+    "VOLLEY|Court2|Tile1_5_0",
+    "VOLLEY|Court2|Tile1_5_1",
+    "VOLLEY|Court2|Tile1_5_2",
+    "VOLLEY|Court2|Tile1_5_3",
+    "VOLLEY|Court2|Tile1_5_4",
+    "VOLLEY|Court2|Tile1_5_5",
+    "VOLLEY|Court2|Tile1_6_0",
+    "VOLLEY|Court2|Tile1_6_1",
+    "VOLLEY|Court2|Tile1_6_2",
+    "VOLLEY|Court2|Tile1_6_3",
+    "VOLLEY|Court2|Tile1_6_4",
+    "VOLLEY|Court2|Tile1_6_5",
+    "VOLLEY|Court2|Tile2_0_0",
+    "VOLLEY|Court2|Tile2_0_1",
+    "VOLLEY|Court2|Tile2_0_2",
+    "VOLLEY|Court2|Tile2_0_3",
+    "VOLLEY|Court2|Tile2_0_4",
+    "VOLLEY|Court2|Tile2_0_5",
+    "VOLLEY|Court2|Tile2_1_0",
+    "VOLLEY|Court2|Tile2_1_1",
+    "VOLLEY|Court2|Tile2_1_2",
+    "VOLLEY|Court2|Tile2_1_3",
+    "VOLLEY|Court2|Tile2_1_4",
+    "VOLLEY|Court2|Tile2_1_5",
+    "VOLLEY|Court2|Tile2_2_0",
+    "VOLLEY|Court2|Tile2_2_1",
+    "VOLLEY|Court2|Tile2_2_2",
+    "VOLLEY|Court2|Tile2_2_3",
+    "VOLLEY|Court2|Tile2_2_4",
+    "VOLLEY|Court2|Tile2_2_5",
+    "VOLLEY|Court2|Tile2_3_0",
+    "VOLLEY|Court2|Tile2_3_1",
+    "VOLLEY|Court2|Tile2_3_2",
+    "VOLLEY|Court2|Tile2_3_3",
+    "VOLLEY|Court2|Tile2_3_4",
+    "VOLLEY|Court2|Tile2_3_5",
+    "VOLLEY|Court2|Tile2_4_0",
+    "VOLLEY|Court2|Tile2_4_1",
+    "VOLLEY|Court2|Tile2_4_2",
+    "VOLLEY|Court2|Tile2_4_3",
+    "VOLLEY|Court2|Tile2_4_4",
+    "VOLLEY|Court2|Tile2_4_5",
+    "VOLLEY|Court2|Tile2_5_0",
+    "VOLLEY|Court2|Tile2_5_1",
+    "VOLLEY|Court2|Tile2_5_2",
+    "VOLLEY|Court2|Tile2_5_3",
+    "VOLLEY|Court2|Tile2_5_4",
+    "VOLLEY|Court2|Tile2_5_5",
+    "VOLLEY|Court2|Tile2_6_0",
+    "VOLLEY|Court2|Tile2_6_1",
+    "VOLLEY|Court2|Tile2_6_2",
+    "VOLLEY|Court2|Tile2_6_3",
+    "VOLLEY|Court2|Tile2_6_4",
+    "VOLLEY|Court2|Tile2_6_5"
+   ],
+   "flash": [
+    "VOLLEY|Court2|Flash"
+   ],
+   "ball": "VOLLEY|Court2|BALL"
+  },
+  {
+   "name": "Court3",
+   "pos": [
+    -251.1474,
+    145.0,
+    147.5
+   ],
+   "rot": [
+    0.866025,
+    0.5,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "ballOnly": [
+    "VOLLEY|Court3|NetBallBlocker",
+    "VOLLEY|Court3|BlueTee",
+    "VOLLEY|Court3|RedTee"
+   ],
+   "tees": [
+    "VOLLEY|Court3|BlueTee",
+    "VOLLEY|Court3|RedTee"
+   ],
+   "blue": [
+    -247.6023,
+    148.0369,
+    158.1503
+   ],
+   "red": [
+    -251.5855,
+    140.1612,
+    136.834
+   ],
+   "resets": [
+    {
+     "pos": [
+      -252.341,
+      145.6891,
+      152.9662
+     ],
+     "rot": [
+      0.612372,
+      0.353553,
+      0.612372,
+      -0.353553
+     ],
+     "half": [
+      5.4926,
+      1.28,
+      4.6057
+     ]
+    },
+    {
+     "pos": [
+      -252.3364,
+      145.6865,
+      142.002
+     ],
+     "rot": [
+      -0.612372,
+      -0.353553,
+      0.612372,
+      -0.353553
+     ],
+     "half": [
+      5.4926,
+      1.28,
+      4.6057
+     ]
+    }
+   ],
+   "ceiling": {
+    "pos": [
+     -241.3509,
+     139.344,
+     147.6927
+    ],
+    "rot": [
+     0.866025,
+     0.5,
+     -0.0,
+     0.0
+    ],
+    "half": [
+     6.24,
+     0.08,
+     14.26
+    ]
+   },
+   "lid": {
+    "pos": [
+     -240.788,
+     139.019,
+     147.6927
+    ],
+    "rot": [
+     0.866025,
+     0.5,
+     -0.0,
+     0.0
+    ],
+    "half": [
+     6.7452,
+     0.5509,
+     15.0539
+    ]
+   },
+   "ground": [
+    "VOLLEY|Court3|MainPlayerFloor",
+    "VOLLEY|Court3|PlayerNetBlock"
+   ],
+   "tiles": [
+    "VOLLEY|Court3|Tile1_0_0",
+    "VOLLEY|Court3|Tile1_0_1",
+    "VOLLEY|Court3|Tile1_0_2",
+    "VOLLEY|Court3|Tile1_0_3",
+    "VOLLEY|Court3|Tile1_0_4",
+    "VOLLEY|Court3|Tile1_0_5",
+    "VOLLEY|Court3|Tile1_1_0",
+    "VOLLEY|Court3|Tile1_1_1",
+    "VOLLEY|Court3|Tile1_1_2",
+    "VOLLEY|Court3|Tile1_1_3",
+    "VOLLEY|Court3|Tile1_1_4",
+    "VOLLEY|Court3|Tile1_1_5",
+    "VOLLEY|Court3|Tile1_2_0",
+    "VOLLEY|Court3|Tile1_2_1",
+    "VOLLEY|Court3|Tile1_2_2",
+    "VOLLEY|Court3|Tile1_2_3",
+    "VOLLEY|Court3|Tile1_2_4",
+    "VOLLEY|Court3|Tile1_2_5",
+    "VOLLEY|Court3|Tile1_3_0",
+    "VOLLEY|Court3|Tile1_3_1",
+    "VOLLEY|Court3|Tile1_3_2",
+    "VOLLEY|Court3|Tile1_3_3",
+    "VOLLEY|Court3|Tile1_3_4",
+    "VOLLEY|Court3|Tile1_3_5",
+    "VOLLEY|Court3|Tile1_4_0",
+    "VOLLEY|Court3|Tile1_4_1",
+    "VOLLEY|Court3|Tile1_4_2",
+    "VOLLEY|Court3|Tile1_4_3",
+    "VOLLEY|Court3|Tile1_4_4",
+    "VOLLEY|Court3|Tile1_4_5",
+    "VOLLEY|Court3|Tile1_5_0",
+    "VOLLEY|Court3|Tile1_5_1",
+    "VOLLEY|Court3|Tile1_5_2",
+    "VOLLEY|Court3|Tile1_5_3",
+    "VOLLEY|Court3|Tile1_5_4",
+    "VOLLEY|Court3|Tile1_5_5",
+    "VOLLEY|Court3|Tile1_6_0",
+    "VOLLEY|Court3|Tile1_6_1",
+    "VOLLEY|Court3|Tile1_6_2",
+    "VOLLEY|Court3|Tile1_6_3",
+    "VOLLEY|Court3|Tile1_6_4",
+    "VOLLEY|Court3|Tile1_6_5",
+    "VOLLEY|Court3|Tile2_0_0",
+    "VOLLEY|Court3|Tile2_0_1",
+    "VOLLEY|Court3|Tile2_0_2",
+    "VOLLEY|Court3|Tile2_0_3",
+    "VOLLEY|Court3|Tile2_0_4",
+    "VOLLEY|Court3|Tile2_0_5",
+    "VOLLEY|Court3|Tile2_1_0",
+    "VOLLEY|Court3|Tile2_1_1",
+    "VOLLEY|Court3|Tile2_1_2",
+    "VOLLEY|Court3|Tile2_1_3",
+    "VOLLEY|Court3|Tile2_1_4",
+    "VOLLEY|Court3|Tile2_1_5",
+    "VOLLEY|Court3|Tile2_2_0",
+    "VOLLEY|Court3|Tile2_2_1",
+    "VOLLEY|Court3|Tile2_2_2",
+    "VOLLEY|Court3|Tile2_2_3",
+    "VOLLEY|Court3|Tile2_2_4",
+    "VOLLEY|Court3|Tile2_2_5",
+    "VOLLEY|Court3|Tile2_3_0",
+    "VOLLEY|Court3|Tile2_3_1",
+    "VOLLEY|Court3|Tile2_3_2",
+    "VOLLEY|Court3|Tile2_3_3",
+    "VOLLEY|Court3|Tile2_3_4",
+    "VOLLEY|Court3|Tile2_3_5",
+    "VOLLEY|Court3|Tile2_4_0",
+    "VOLLEY|Court3|Tile2_4_1",
+    "VOLLEY|Court3|Tile2_4_2",
+    "VOLLEY|Court3|Tile2_4_3",
+    "VOLLEY|Court3|Tile2_4_4",
+    "VOLLEY|Court3|Tile2_4_5",
+    "VOLLEY|Court3|Tile2_5_0",
+    "VOLLEY|Court3|Tile2_5_1",
+    "VOLLEY|Court3|Tile2_5_2",
+    "VOLLEY|Court3|Tile2_5_3",
+    "VOLLEY|Court3|Tile2_5_4",
+    "VOLLEY|Court3|Tile2_5_5",
+    "VOLLEY|Court3|Tile2_6_0",
+    "VOLLEY|Court3|Tile2_6_1",
+    "VOLLEY|Court3|Tile2_6_2",
+    "VOLLEY|Court3|Tile2_6_3",
+    "VOLLEY|Court3|Tile2_6_4",
+    "VOLLEY|Court3|Tile2_6_5"
+   ],
+   "flash": [
+    "VOLLEY|Court3|Flash"
+   ],
+   "ball": "VOLLEY|Court3|BALL"
+  }
+ ]
+}
