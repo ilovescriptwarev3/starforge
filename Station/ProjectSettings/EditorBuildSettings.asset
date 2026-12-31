@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Station/Station.unity
+    guid: 12f1df87fb34b3748a844cc771b19d3b
+  - enabled: 1
+    path: Assets/Station/Scenes/Structure.unity
+    guid: 74d2e7d2f00b8e04e9df4a8bb1d1f131
+  - enabled: 1
+    path: Assets/Station/Scenes/TackleBall.unity
+    guid: 395270310cf699041ada8e36eb1af05d
+  - enabled: 1
+    path: Assets/Station/Scenes/Club.unity
+    guid: 1728728010823ef43880ad09fcadff12
+  - enabled: 1
+    path: Assets/Station/Scenes/Parkour.unity
+    guid: f58617e802636e345ae84ece451b25b6
+  - enabled: 1
+    path: Assets/Station/Scenes/Central.unity
+    guid: 6cfbb6ee98cc2b24db52d2225bc9131e
+  - enabled: 1
+    path: Assets/Station/Scenes/Scraprun.unity
+    guid: 157941b810106274db3b31cf8f5f1518
+  - enabled: 1
+    path: Assets/Station/Scenes/ZDrift.unity
+    guid: 3ca10d77118adc346bce23e77060f364
+  - enabled: 1
+    path: Assets/Station/Scenes/Transit.unity
+    guid: fc83656eb43c4ea45b0d5a1dd5beb405
+  - enabled: 1
+    path: Assets/Station/Scenes/LevelEditor.unity
+    guid: b84587cbc03a62b47956c9852e5c9954
+  - enabled: 1
+    path: Assets/Station/Scenes/Entry.unity
+    guid: 8e144cbfc7ee32b43b56c029b28dd484
+  - enabled: 1
+    path: Assets/Station/Scenes/Shuttle.unity
+    guid: a5a43ce48a7a5ed49baaf63af4e72c14
+  - enabled: 1
+    path: Assets/Station/Scenes/Ares.unity
+    guid: 0c67689fc0edbcb4185ae00ba9707095
+  - enabled: 1
+    path: Assets/Station/Scenes/Ares2.unity
+    guid: df66e68c8dd254a4993dccffe8076833
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 5a4f03bc3ef0c9340bf23720073131ca, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: e13af910517c75e43887abd3ef9330ec, type: 2}
+  m_UseUCBPForAssetBundles: 0

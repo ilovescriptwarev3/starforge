@@ -1,0 +1,1 @@
+{ "name": "Starforge.Movement", "references": ["Unity.InputSystem"], "allowUnsafeCode": true, "autoReferenced": true }
