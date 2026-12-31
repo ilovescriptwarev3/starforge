@@ -1,0 +1,8 @@
+A2/Content/WwiseAudio/Event/10/Play_PledgeCore_2_ReadyPing.bnk
+A2/Content/WwiseAudio/Event/10/Play_PledgeCore_7_Disengage.bnk
+A2/Content/WwiseAudio/Event/26/Play_PledgeCore_6_Reset.bnk
+A2/Content/WwiseAudio/Event/27/Play_Error.bnk
+A2/Content/WwiseAudio/Event/27/Play_PledgeCore_1_InitialBuildup.bnk
+A2/Content/WwiseAudio/Event/38/Play_PledgeCore_3_ReadyLoop.bnk
+A2/Content/WwiseAudio/Event/38/Play_PledgeCore_4_OnGrab.bnk
+A2/Content/WwiseAudio/Event/40/Play_PledgeCore_5_OnPull.bnk

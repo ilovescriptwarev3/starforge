@@ -1,0 +1,412 @@
+{
+ "name": "Level 5",
+ "slot": "LE_Underground_01",
+ "prefabs": [
+  {
+   "prefabType": "Mesh",
+   "idx": "b4665e72560b",
+   "name": "Halfpipe 4m 4m 01a",
+   "mesh": "SM_Halfpipe_4m_4m_01a",
+   "variant": "CG1",
+   "meshId": 700,
+   "position": {
+    "x": -3000.0,
+    "y": -2450.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "c5607c7cd913",
+   "name": "GEN Wall T QR 2m 4m 01a",
+   "mesh": "SM_GEN_Wall_T_QR_2m_4m_01a",
+   "variant": "",
+   "meshId": 409,
+   "position": {
+    "x": -2850.0,
+    "y": -2550.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "9fd5973494b3",
+   "name": "GEN Wall Straight QR 4m 4m 01a",
+   "mesh": "SM_GEN_Wall_Straight_QR_4m_4m_01a",
+   "variant": "",
+   "meshId": 406,
+   "position": {
+    "x": -2300.0,
+    "y": -2400.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 90.00001525878906,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "ae24bb736e1c",
+   "name": "GEN Wall Straight QR 4m 4m 01a",
+   "mesh": "SM_GEN_Wall_Straight_QR_4m_4m_01a",
+   "variant": "",
+   "meshId": 406,
+   "position": {
+    "x": -1900.0,
+    "y": -2400.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 90.00001525878906,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "ebb38b14801a",
+   "name": "GEN Wall Straight QR 4m 4m 01a",
+   "mesh": "SM_GEN_Wall_Straight_QR_4m_4m_01a",
+   "variant": "",
+   "meshId": 406,
+   "position": {
+    "x": -3400.0,
+    "y": -2050.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "fbbf3e1f33ac",
+   "name": "GEN Wall Straight QR 4m 4m 01a",
+   "mesh": "SM_GEN_Wall_Straight_QR_4m_4m_01a",
+   "variant": "",
+   "meshId": 406,
+   "position": {
+    "x": -3400.0,
+    "y": -1650.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "f8411ce1a55f",
+   "name": "GEN Wall Straight QR 4m 4m 01a",
+   "mesh": "SM_GEN_Wall_Straight_QR_4m_4m_01a",
+   "variant": "",
+   "meshId": 406,
+   "position": {
+    "x": -3400.0,
+    "y": -1250.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "1941cf79478a",
+   "name": "GEN Wall Straight QR 4m 4m 01a",
+   "mesh": "SM_GEN_Wall_Straight_QR_4m_4m_01a",
+   "variant": "",
+   "meshId": 406,
+   "position": {
+    "x": -3000.0,
+    "y": -800.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 90.00001525878906,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "5430c43672c5",
+   "name": "CLB GeneralSlotBase 01a",
+   "mesh": "SM_CLB_GeneralSlotBase_01a",
+   "variant": "",
+   "meshId": 751,
+   "position": {
+    "x": -1500.0,
+    "y": -6070.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "d2a2a1d00a36",
+   "name": "CLB GeneralSlotBase 01a",
+   "mesh": "SM_CLB_GeneralSlotBase_01a",
+   "variant": "",
+   "meshId": 751,
+   "position": {
+    "x": -1500.0,
+    "y": -4050.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "7bbcd02304ed",
+   "name": "CLB GeneralSlotBase 01a",
+   "mesh": "SM_CLB_GeneralSlotBase_01a",
+   "variant": "",
+   "meshId": 751,
+   "position": {
+    "x": 1719.9998779296875,
+    "y": -4050.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "c2db69fab19f",
+   "name": "CLB GeneralSlotBase 01a",
+   "mesh": "SM_CLB_GeneralSlotBase_01a",
+   "variant": "",
+   "meshId": 751,
+   "position": {
+    "x": 1720.0001220703125,
+    "y": -6069.99951171875,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "247610a34a2c",
+   "name": "JBC MiddleBridge",
+   "mesh": "SM_JBC_MiddleBridge",
+   "variant": "",
+   "meshId": 176,
+   "position": {
+    "x": 360.0,
+    "y": -5089.99951171875,
+    "z": 789.9993896484375
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "f476cf306211",
+   "name": "GEN Floor 8m 8m 0HF 01a CG1",
+   "mesh": "SM_GEN_Floor_8m_8m_0HF_01a_CG1",
+   "variant": "CG1",
+   "meshId": 328,
+   "position": {
+    "x": 650.0,
+    "y": -5470.00048828125,
+    "z": 2069.998046875
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  }
+ ]
+}

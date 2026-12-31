@@ -1,0 +1,2 @@
+A2/Content/netcore/BP_GameSoundManager.uasset
+A2/Content/A2/Prefabs/Tackleball/BP_GameSoundActor.uasset

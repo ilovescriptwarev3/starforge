@@ -1,0 +1,238 @@
+{
+    "name": "Level 2",
+    "slot": "LE_Underground_01",
+    "prefabs": [
+        {
+            "prefabType": "Mesh",
+            "idx": "241e994f55df",
+            "name": "Pyramid 2m 2m 02a",
+            "mesh": "SM_Pyramid_2m_2m_02a",
+            "variant": "CG1",
+            "meshId": 717,
+            "position": {
+                "x": 200.0,
+                "y": -1550.0,
+                "z": 50.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "6d80b78b9959",
+            "name": "CLB Scoreboard 01a",
+            "mesh": "SM_CLB_Scoreboard_01a",
+            "variant": "",
+            "meshId": 752,
+            "position": {
+                "x": 650.0,
+                "y": -1450.0,
+                "z": 200.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "0328fd8d7daa",
+            "name": "MiniDriftballArena 01",
+            "mesh": "SM_MiniDriftballArena_01",
+            "variant": "",
+            "meshId": 753,
+            "position": {
+                "x": 1650.0,
+                "y": 50.0,
+                "z": 250.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "23f6d4822fec",
+            "name": "SphereMesh",
+            "mesh": "SM_SphereMesh",
+            "variant": "",
+            "meshId": 397,
+            "position": {
+                "x": 1100.0,
+                "y": 150.0,
+                "z": 150.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "a7e28731ef05",
+            "name": "Vertical Monitor 01d",
+            "mesh": "SM_Vertical_Monitor_01d",
+            "variant": "",
+            "meshId": 774,
+            "position": {
+                "x": 650.0,
+                "y": 2650.0,
+                "z": 100.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "e60afd7236e6",
+            "name": "Vertical Monitor 01a",
+            "mesh": "SM_Vertical_Monitor_01a",
+            "variant": "",
+            "meshId": 771,
+            "position": {
+                "x": 650.0,
+                "y": 2750.0,
+                "z": 100.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "28d278977bab",
+            "name": "GEN Catwalk Str 4x4m 03a",
+            "mesh": "SM_GEN_Catwalk_Str_4x4m_03a",
+            "variant": "CG1_E1",
+            "meshId": 676,
+            "position": {
+                "x": 100.0,
+                "y": 2350.0,
+                "z": 50.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "6c8869c50a02",
+            "name": "Catwalk CrvRgt 4x12m 01a",
+            "mesh": "SM_Catwalk_CrvRgt_4x12m_01a",
+            "variant": "CP2_E1",
+            "meshId": 296,
+            "position": {
+                "x": 800.0,
+                "y": 2800.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+A2/Content/A2/Maps/Station_Prime/LIs_PKR.umap
+A2/Content/A2/Maps/Districts/Parkour/PKR_Digsite_Plaza.umap
+A2/Content/A2/Maps/Districts/Parkour/PKR_Quarry_Crystal.umap

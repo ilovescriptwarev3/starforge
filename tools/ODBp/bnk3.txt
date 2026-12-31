@@ -1,0 +1,4 @@
+A2/Content/WwiseAudio/Event/23/Play_Quest_RedCoinTimed_Collected.bnk
+A2/Content/WwiseAudio/Event/25/Play_Quest_RedCoinTimed_TickTock.bnk
+A2/Content/WwiseAudio/Event/34/Play_Quest_RedCoinTimed_Complete.bnk
+A2/Content/WwiseAudio/Event/36/Play_Challenge_Start.bnk

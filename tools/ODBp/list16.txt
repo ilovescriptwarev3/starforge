@@ -1,0 +1,2 @@
+A2/Content/Config/C_BallRestitutionFactorSpeed.uasset
+A2/Content/Config/C_PropHitHandSpeedRestitutionCurve.uasset

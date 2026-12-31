@@ -1,0 +1,7 @@
+A2/Content/A2/Prefabs/Primitives/Purple/Prefab_BP_Cube2Primitive.uasset
+A2/Content/A2/Prefabs/Primitives/Purple/Prefab_BP_Cylinder.uasset
+A2/Content/A2/Prefabs/Primitives/Purple/Prefab_BP_QuarterCylinder.uasset
+A2/Content/A2/Prefabs/Primitives/Purple/Prefab_BP_SmallCubePrimitive.uasset
+A2/Content/A2/Prefabs/Primitives/Purple/Prefab_BP_Sphere.uasset
+A2/Content/A2/Prefabs/Primitives/Triggers/Prefab_BP_CubePrimitive_Trigger.uasset
+A2/Content/A2/Prefabs/Primitives/Triggers/Prefab_BP_CylinderPrimitive_Trigger.uasset

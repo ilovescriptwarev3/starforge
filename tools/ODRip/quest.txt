@@ -1,0 +1,4 @@
+A2/Content/A2/Enviro/Props/Kiosk/SM_Quest_Beacon_02a.uasset
+A2/Content/A2/Enviro/Props/Kiosk/SM_Quest_Beacon_Button_02a_Taller.uasset
+A2/Content/A2/Progression/Button/SM_GlyphCone.uasset
+A2/Content/A2/Progression/TimedQuest/SM_Quest_ChipCube_01a.uasset

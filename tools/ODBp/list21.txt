@@ -1,0 +1,4 @@
+A2/Content/A2/MaterialLibrary/Arenas/T_2DArray_TeamLogos.uasset
+A2/Content/A2/MaterialLibrary/Enviro/ColorSwatches/T_ColorSwatch_SIM.uasset
+A2/Content/Developers/MitchelClayton/Vista/Textures/TC_SB_August_06_low.uasset
+A2/Content/Developers/MitchelClayton/Vista/Utility/T_ArrowUp.uasset

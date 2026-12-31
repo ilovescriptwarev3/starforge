@@ -1,0 +1,11 @@
+A2/Content/Config/C_BallRestitutionFactorSpeed.uasset
+A2/Content/netcore/BP_BallSpawner.uasset
+A2/Content/netcore/BP_HeartBall.uasset
+A2/Content/netcore/BP_JakeBall.uasset
+A2/Content/netcore/BP_JakeballRollbackRenderer.uasset
+A2/Content/netcore/BP_JakeBallSpawner.uasset
+A2/Content/netcore/BP_SoccerBall.uasset
+A2/Content/netcore/BP_VRPawn.uasset
+A2/Content/netcore/BP_ZDriftGamemodeBall.uasset
+A2/Content/Environments/A2/BP_ScoreboardA_Sideboard.uasset
+A2/Content/A2/Effects/TackleBall/Goal/MainGoal/BP_VFX_TackleBallGoal01a.uasset

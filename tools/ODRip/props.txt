@@ -1,0 +1,6 @@
+A2/Content/A2/Characters/Cosmetics/Back/SM_COS_BottleA.uasset
+A2/Content/A2/Characters/Cosmetics/Back/SM_COS_HotDog.uasset
+A2/Content/A2/Characters/TransmissionEchoReceiver/SM_TransmissionEchoReceiverA.uasset
+A2/Content/A2/Characters/Cosmetics/Back/SM_COS_Ramen_Storm.uasset
+A2/Content/A2/Characters/A2RobotD/SM_A2RobotD_Kiosk.uasset
+A2/Content/A2/Characters/Cosmetics/Mannequin/SM_A2RobotD_Mannequin_EyeDisplay.uasset

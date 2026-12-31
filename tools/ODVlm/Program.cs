@@ -1,0 +1,14 @@
+using CUE4Parse.UE4.Assets.Exports; using CUE4Parse.MappingsProvider.Usmap; using CUE4Parse.Compression; using System.Reflection; using CUE4Parse.FileProvider; using CUE4Parse.UE4.Versions; using CUE4Parse.MappingsProvider; using Newtonsoft.Json;
+// ODVlm <paks> <usmap> <list.txt> <outdir>: which build data files hold a volumetric lightmap; writes it as json + raw layers
+var p = new DefaultFileProvider(args[0], SearchOption.AllDirectories, new VersionContainer(EGame.GAME_UE5_5), StringComparer.OrdinalIgnoreCase); p.Initialize(); p.Mount(); p.MappingsContainer = new FileUsmapTypeMappingsProvider(args[1]);
+const BindingFlags F = BindingFlags.Public | BindingFlags.Instance; object? G(object? o, string n) => o == null ? null : o.GetType().GetField(n, F)?.GetValue(o) ?? o.GetType().GetProperty(n, F)?.GetValue(o);
+foreach (var f in File.ReadAllLines(args[2]).Select(x => x.Trim()).Where(x => x != "")) try
+{
+    foreach (var e in p.LoadPackage(f).GetExports())
+    {
+        if (!e.ExportType.Contains("MapBuildData")) continue; var d = G(e, "LevelPrecomputedVolumetricLightmapBuildData") as System.Collections.IDictionary; Console.WriteLine($"{Path.GetFileNameWithoutExtension(f)} volumes {d?.Count}"); if (d == null) continue; int k = 0;
+        foreach (System.Collections.DictionaryEntry q in d) { var v = q.Value; if (v == null) { Console.WriteLine("  empty"); continue; } var o = new Dictionary<string, object?>(); foreach (var m in v.GetType().GetFields(F)) { var x = m.GetValue(v); if (x == null) continue; var layers = x.GetType().GetFields(F).FirstOrDefault(y => y.FieldType == typeof(byte[])); if (layers != null) Dump(m.Name, x, layers.Name); else if (m.Name.Contains("Brick") && x.GetType().IsClass) { foreach (var y in x.GetType().GetFields(F)) { var z = y.GetValue(x); if (z is Array a && a.Length > 0 && a.GetValue(0)?.GetType().GetFields(F).Any(t => t.FieldType == typeof(byte[])) == true) { int i = 0; foreach (var l in a) Dump(y.Name + i++, l!, l!.GetType().GetFields(F).First(t => t.FieldType == typeof(byte[])).Name); } else if (z != null) { var lf = z.GetType().GetFields(F).FirstOrDefault(t => t.FieldType == typeof(byte[])); if (lf != null) Dump(y.Name, z, lf.Name); else o[y.Name] = z.ToString(); } } } else o[m.Name] = x is Array ar ? $"{x.GetType().Name} {ar.Length}" : x.ToString(); }
+            void Dump(string n, object l, string field) { var b = (byte[])l.GetType().GetField(field, F)!.GetValue(l)!; o[n] = $"{b.Length} bytes {G(l, "Format")}"; if (b.Length > 0) File.WriteAllBytes(Path.Combine(args[3], $"{Path.GetFileNameWithoutExtension(f)}.{k}.{n}.raw"), b); }
+            File.WriteAllText(Path.Combine(args[3], $"{Path.GetFileNameWithoutExtension(f)}.{k}.json"), JsonConvert.SerializeObject(o, Formatting.Indented)); Console.WriteLine("  " + JsonConvert.SerializeObject(o)); k++; }
+    }
+} catch (Exception ex) { Console.WriteLine(f + " " + ex.Message.Split('\n')[0]); }

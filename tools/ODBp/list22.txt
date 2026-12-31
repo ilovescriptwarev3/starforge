@@ -1,0 +1,4 @@
+A2/Content/WwiseAudio/Events/Quest_Events/Play_Challenge_Start.uasset
+A2/Content/WwiseAudio/Events/Quest_Events/Quest_RedCoinTimed_Events/Play_Quest_RedCoinTimed_Collected.uasset
+A2/Content/WwiseAudio/Events/Quest_Events/Quest_RedCoinTimed_Events/Play_Quest_RedCoinTimed_Complete.uasset
+A2/Content/WwiseAudio/Events/Quest_Events/Quest_RedCoinTimed_Events/Play_Quest_RedCoinTimed_TickTock.uasset

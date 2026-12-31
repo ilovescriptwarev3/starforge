@@ -1,0 +1,2 @@
+A2/Content/UI/Materials/M_PlaceBallSign.uasset
+A2/Content/UI/Meshes/SM_PlaceBallSign.uasset

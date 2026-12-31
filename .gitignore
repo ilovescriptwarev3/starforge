@@ -1,0 +1,33 @@
+# only what is listed here goes up
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Station/
+!/Dashboard/
+!/tools/
+!/Levels/
+!/Thumbnail/
+!/Starforge Privacy Policy.txt
+!/.mcp.json
+# Unity makes these itself
+/Station/Library/
+/Station/Temp/
+/Station/Logs/
+/Station/UserSettings/
+/Station/obj/
+/Station/*.csproj
+/Station/*.sln
+/Station/*.slnx
+# private: the dashboard's key, and who played
+/Dashboard/link.json
+/Dashboard/data/
+name.txt
+*.keystore
+*.jks
+.env
+__pycache__/
+/tools/**/bin/
+/tools/**/obj/
+/tools/Library/
+*.old

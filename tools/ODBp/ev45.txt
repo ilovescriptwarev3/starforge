@@ -1,0 +1,12 @@
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_1_InitialBuildup.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_2_ReadyPing.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_3_ReadyLoop.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_4_OnGrab.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_5_OnPull.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_6_Reset.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Play_PledgeCore_7_Disengage.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Heartball_Events/Stop_PledgeCore__ALL.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Play_Heartball_Hacked_Status.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Play_Heartball_Impact_Hacked.uasset
+A2/Content/WwiseAudio/Events/Ball_Events/Play_Heartball_Impact_Unhacked_Status.uasset
+A2/Content/WwiseAudio/Events/UI/Play_Error.uasset

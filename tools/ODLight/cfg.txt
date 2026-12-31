@@ -1,0 +1,12 @@
+A2/Content/Config/BP_GrabConfig_Default.uasset
+A2/Content/Config/BP_GrabConfig_Quest.uasset
+A2/Content/Config/BP_GrabConfig_QuestLink.uasset
+A2/Content/Config/BP_GrabConfig_Rift.uasset
+A2/Content/Config/C_BallRestitutionFactorSpeed.uasset
+A2/Content/Config/C_ClampPushOffBaseSpeed.uasset
+A2/Content/Config/C_ClampPushOffGainedSpeed.uasset
+A2/Content/Config/C_PropHitHandSpeedRestitutionCurve.uasset
+A2/Content/Config/C_RegrabSpeeds.uasset
+A2/Content/Config/LevelEditorConfigData.uasset
+A2/Content/Config/SE_PropertyMetadataSaver.uasset
+A2/Content/Config/SE_TypeCache.uasset

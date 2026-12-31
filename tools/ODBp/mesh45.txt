@@ -1,0 +1,4 @@
+A2/Content/A2/Enviro/Sets/Tackleball/Arena/SM_TKB_ArenaShieldC3.uasset
+A2/Content/A2/Enviro/Sets/Shop/SM_TKB_OnboardingInteriorWalkwayBA_Shield.uasset
+A2/Content/A2/Enviro/Sets/Shop/SM_TKB_OnboardingInteriorWalkwayD_Shield.uasset
+A2/Content/A2/Enviro/Sets/Tackleball/HalfCourt/SM_TKB_HalfCourtShieldA.uasset

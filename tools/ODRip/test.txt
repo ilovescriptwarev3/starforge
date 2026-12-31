@@ -1,0 +1,12 @@
+A2/Content/A2/Enviro/Props/Doors/SM_Door_Bulkhead_Exterior_4m_01a_CG3_E2.uasset
+A2/Content/A2/Enviro/Props/Doors/SM_Door_Bulkhead_Frame_01a_CG1.uasset
+A2/Content/A2/Enviro/Sets/Tackleball/Signs/SM_Floor_Arrow_01b.uasset
+A2/Content/A2/Enviro/Sets/Tackleball/Signs/SM_Floor_RingSign_01a.uasset
+A2/Content/Developers/MitchelClayton/LookDev/KitPieces/SM_Wall_1m_T_01.uasset
+A2/Content/A2/Enviro/Sets/Generic/BasicShapes/SM_Cone_1m_01a_CG1.uasset
+A2/Content/A2/Enviro/Props/Barrel/SM_Barrel_01a_CB.uasset
+A2/Content/A2/Enviro/Props/Crates/SM_Crate_01a.uasset
+A2/Content/A2/Enviro/Props/Trees/SM_Bush_Mech_1m_01c.uasset
+A2/Content/A2/Enviro/Sets/Rocks/SM_Crystal_Shard_01.uasset
+A2/Content/A2/Enviro/Props/Kiosk/SM_QuestKioskBeacon_02.uasset
+A2/Content/A2/Enviro/Sets/Club/SM_CLB_CentralPond_01.uasset

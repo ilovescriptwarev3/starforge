@@ -1,0 +1,16 @@
+A2/Content/BP_PlayerRenderer_GhostCheap.uasset
+A2/Content/Config/C_ClampPushOffBaseSpeed.uasset
+A2/Content/Config/C_ClampPushOffGainedSpeed.uasset
+A2/Content/netcore/BP_PlayerRenderer.uasset
+A2/Content/netcore/BP_PlayerRenderer_Ghost.uasset
+A2/Content/netcore/BP_VRPlayerController.uasset
+A2/Content/UI/BP_PlayerProxy.uasset
+A2/Content/A2/3DMinimap/BP_MinimapPlayer.uasset
+A2/Content/A2/Audio/BP_Audio_StationThruster.uasset
+A2/Content/A2/MassEntities/DA_A2MassPlayerEntity.uasset
+A2/Content/A2/Interactables/Tools/Racket/BP_Wieldable_VRMLPaddle.uasset
+A2/Content/A2/Progression/LevelEditorQuest/Rookie/BP_ThrusterDisabler.uasset
+A2/Content/A2/TechTree/Blueprints/Items/PingPongPaddle/BP_Wieldable_PingPongPaddle.uasset
+A2/Content/A2/TechTree/Blueprints/Items/PingPongPaddle/BP_Wieldable_PingPongPaddle_ThirdPerson.uasset
+A2/Content/A2/TechTree/Blueprints/Items/RattlePaddle/BP_Wieldable_RattlePaddle.uasset
+A2/Content/A2/TechTree/Blueprints/Items/RattlePaddle/BP_Wieldable_RattlePaddle_ThirdPerson.uasset

@@ -1,0 +1,4 @@
+A2/Content/A2/Effects/TackleBall/SM_WideGoalEffect_01.uasset
+A2/Content/A2/Maps/Districts/Parkour/PKR_Digsite_Plaza.umap
+A2/Content/A2/Maps/Districts/TackleBall/TKB_MoontowerParkEast.umap
+A2/Content/A2/Maps/Districts/TransitStations/TransitStation_Mainframe_CLB.umap

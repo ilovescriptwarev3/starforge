@@ -1,0 +1,4 @@
+A2/Content/UI/WBP_HUDCanvasPerf.uasset
+A2/Content/UI/Textures/M_HUD.uasset
+A2/Content/A2/MaterialLibrary/UI/M_HUDBallIndicator.uasset
+A2/Content/A2/Effects/HUD/Widget3DPassThrough_NoDepth_Inst.uasset

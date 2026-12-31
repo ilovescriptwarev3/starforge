@@ -1,0 +1,6 @@
+"""volleyrip.py : exports the volleyball courts' models and materials from the older build, added to raw/sc"""
+import json,os,subprocess,sys,shutil
+R='F:/ODMapKit/raw/'; S='E:/claude-tmp/claude/s/870836600218/scratchpad/'; P=json.load(open(R+'extra_volley.json')); PK='C:/Users/disco/Downloads/AnotherAxiom-A2-Rift/A2/Content/Paks'
+open(S+'vr.txt','w').write('\n'.join(sorted({p['mesh'].rsplit('.',1)[0] for p in P if not p['mesh'].startswith('/Engine/')}))); open(S+'vm.txt','w').write('\n'.join(sorted({m.replace('/Developers/ARCHIVE/Materials/','/A2/MaterialLibrary/PrototypeMats/') for p in P for m in p['mats'] if m}))); os.makedirs(R+'vb',exist_ok=True); os.environ['DOTNET_ROOT']='F:\\a2rip\\dotnet'
+PK=os.environ.get('PAKS',PK); p=subprocess.run([sys.executable,'F:/ODMapKit/tools/run_safe.py','1.8','F:/a2rip/dotnet/dotnet.exe','F:/ODMapKit/tools/ODRip/bin/out3/ODRip.dll',PK,R+'vb','C:/Users/disco/Downloads/1.0.31419.usmap',S+'vr.txt',S+'vm.txt'],capture_output=True,text=True,encoding='utf-8',errors='replace'); print((p.stdout or '')[-400:],(p.stderr or '')[-300:])
+d=json.load(open(R+'vb/materials.json',encoding='utf-8')); print({k:len(v) for k,v in d.items()},list(d['materials'])); print(open(R+'vb/failures.txt',encoding='utf-8').read()[:800])

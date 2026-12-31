@@ -1,0 +1,9 @@
+A2/Content/Haptics/Haptic_Alert.uasset
+A2/Content/Haptics/Haptic_CoreOnTouch.uasset
+A2/Content/Haptics/Haptic_CoreOnTouchPing.uasset
+A2/Content/Haptics/Haptic_ForceRelease.uasset
+A2/Content/Haptics/Haptic_Generic.uasset
+A2/Content/Haptics/Haptic_Grab.uasset
+A2/Content/Haptics/Haptic_Grind.uasset
+A2/Content/Haptics/Haptic_Heartbeat.uasset
+A2/Content/netcore/BP_PlayerRenderer.uasset

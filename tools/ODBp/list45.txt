@@ -1,0 +1,4 @@
+A2/Content/netcore/BP_HeartBall_small.uasset
+A2/Content/UI/DA_TeamColors.uasset
+A2/Content/netcore/Curve_HeartCore_Float.uasset
+A2/Content/netcore/BP_HeartCore.uasset

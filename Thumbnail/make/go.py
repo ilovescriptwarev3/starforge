@@ -1,0 +1,2 @@
+import sys,os; sys.path.insert(0,'F:/ODMapKit/tools'); import limits
+r=limits.run(['C:/Program Files/Blender Foundation/Blender 5.2/blender.exe','-b','--factory-startup','-noaudio','-t','2','-P',os.path.dirname(os.path.abspath(__file__))+'/render.py','--']+sys.argv[1:],3.0,seconds=600,floor=3000,small=True,stdout=open(os.path.dirname(os.path.abspath(__file__))+'/render.log','w'),stderr=-2); print(r)

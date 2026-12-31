@@ -1,0 +1,62 @@
+// ODLevel <paks> <usmap> <root map> <out.json> : walks a map and everything it loads; writes every placed mesh with its world matrix (Unreal space, row vectors)
+using CUE4Parse.FileProvider; using CUE4Parse.MappingsProvider.Usmap; using CUE4Parse.UE4.Versions; using CUE4Parse.UE4.Assets; using CUE4Parse.UE4.Assets.Exports; using CUE4Parse.UE4.Assets.Exports.StaticMesh; using CUE4Parse.UE4.Objects.UObject; using CUE4Parse.UE4.Objects.Core.Math;
+using Newtonsoft.Json; using Newtonsoft.Json.Linq;
+using var p = new DefaultFileProvider(args[0], SearchOption.AllDirectories, new VersionContainer(EGame.GAME_UE5_5), StringComparer.OrdinalIgnoreCase);
+p.ReadNaniteData = !args.Contains("nonanite"); p.Initialize(); p.Mount(); p.MappingsContainer = new FileUsmapTypeMappingsProvider(args[1]);
+var seen = new HashSet<string>(); var place = new JArray(); var lights = new JArray(); var starts = new JArray(); var tree = new List<string>(); var meshes = new Dictionary<string, JObject>(); var fails = new List<string>(); var other = new SortedDictionary<string, int>();
+double[] Mul(double[] a, double[] b) { var r = new double[16]; for (int i = 0; i < 4; i++) for (int j = 0; j < 4; j++) for (int k = 0; k < 4; k++) r[i * 4 + j] += a[i * 4 + k] * b[k * 4 + j]; return r; }
+double[] Trs(FVector l, FRotator o, FVector s) {
+    double d = Math.PI / 180, sp = Math.Sin(o.Pitch * d), cp = Math.Cos(o.Pitch * d), sy = Math.Sin(o.Yaw * d), cy = Math.Cos(o.Yaw * d), sr = Math.Sin(o.Roll * d), cr = Math.Cos(o.Roll * d);
+    return [cp*cy*s.X, cp*sy*s.X, sp*s.X, 0, (sr*sp*cy-cr*sy)*s.Y, (sr*sp*sy+cr*cy)*s.Y, -sr*cp*s.Y, 0, -(cr*sp*cy+sr*sy)*s.Z, (cy*sr-cr*sp*sy)*s.Z, cr*cp*s.Z, 0, l.X, l.Y, l.Z, 1]; }
+double[] Id() => Trs(new FVector(0, 0, 0), new FRotator(0, 0, 0), new FVector(1, 1, 1));
+// A property, falling back to the blueprint/class template it was made from.
+bool Get<T>(UObject o, string n, out T v) { for (int i = 0; o != null && i < 8; i++) { if (o.TryGetValue(out v, n)) return true; try { o = o.Template?.Load(); } catch { break; } } v = default; return false; }
+T Or<T>(UObject o, string n, T d) => Get<T>(o, n, out var v) ? v : d;
+double[] World(UObject c, int depth = 0) {
+    var m = Trs(Or(c, "RelativeLocation", new FVector(0, 0, 0)), Or(c, "RelativeRotation", new FRotator(0, 0, 0)), Or(c, "RelativeScale3D", new FVector(1, 1, 1)));
+    if (depth < 30 && c.TryGetValue(out UObject par, "AttachParent") && par != null) m = Mul(m, World(par, depth + 1)); return m; }
+string Id2(UObject m) => m.GetPathName();
+JArray Mats(UObject c) { var a = new JArray(); if (Get<FPackageIndex[]>(c, "OverrideMaterials", out var l) && l != null) foreach (var i in l) a.Add(i == null || i.IsNull ? null : i.ResolvedObject?.GetPathName()); return a; }
+void Walk(string map, double[] at, string chain, int depth) {
+    var name = map.Split('/')[^1]; if (depth > 12 || chain.Split('>').Contains(name)) return; IPackage pkg;
+    try { pkg = p.LoadPackage(map); } catch (Exception e) { fails.Add("MAP " + map + " :: " + e.Message.Split('\n')[0]); return; }
+    Console.Error.WriteLine("level " + depth + " " + name);
+    if (!seen.Add(name + "@" + string.Join(",", at.Select(v => Math.Round(v, 1))))) return;   // the same level in the same spot is listed more than once
+    var ex = pkg.GetExports().ToList(); int n = 0, far = 0, hid = 0; var line = tree.Count; tree.Add("");
+    foreach (var c in ex) {
+        if (c.ExportType is "PointLightComponent" or "SpotLightComponent" or "RectLightComponent") { var la = c.Outer?.Load(); if (la == null || c.Flags.HasFlag(EObjectFlags.RF_ArchetypeObject) || c.Flags.HasFlag(EObjectFlags.RF_ClassDefaultObject) || !Or(c, "bVisible", true) || Or(la, "bHidden", false) || !Or(c, "bAffectsWorld", true)) continue;
+            var lc = Or(c, "LightColor", new FColor(255, 255, 255, 255)); lights.Add(new JObject { ["level"] = chain + ">" + name, ["type"] = c.ExportType[..4], ["guid"] = Or(c, "LightGuid", new CUE4Parse.UE4.Objects.Core.Misc.FGuid()).ToString(), ["oguid"] = Or(c, "OriginalLightGuid", new CUE4Parse.UE4.Objects.Core.Misc.FGuid()).ToString(), ["m"] = new JArray(Mul(World(c), at)), ["color"] = new JArray(lc.R, lc.G, lc.B), ["intensity"] = Or(c, "Intensity", 5000f), ["units"] = Or(c, "IntensityUnits", new FName("ELightUnits::Unitless")).Text, ["radius"] = Or(c, "AttenuationRadius", 1000f), ["inner"] = Or(c, "InnerConeAngle", 0f), ["outer"] = Or(c, "OuterConeAngle", 44f), ["invsq"] = Or(c, "bUseInverseSquaredFalloff", true), ["exp"] = Or(c, "LightFalloffExponent", 8f), ["temp"] = Or(c, "bUseTemperature", false) ? Or(c, "Temperature", 6500f) : 0f, ["mob"] = Or(c, "Mobility", new FName("default")).Text }); continue; }
+        if (c.ExportType == "CapsuleComponent" && c.Outer?.Load()?.ExportType == "PlayerStart") { starts.Add(new JObject { ["level"] = chain + ">" + name, ["m"] = new JArray(Mul(World(c), at)) }); continue; }
+        bool sm = c.ExportType.Contains("StaticMeshComponent"), spl = c.ExportType.Contains("SplineMesh");
+        if (!sm && !spl) { if (c.ExportType.EndsWith("Component") && (c.ExportType.Contains("Skeletal") || c.ExportType.Contains("Decal") || c.ExportType.Contains("Landscape") || c.ExportType.Contains("Instanced") || c.ExportType.Contains("ChildActor") || c.ExportType.Contains("Brush"))) { var k = c.ExportType + "@" + name; other[k] = other.GetValueOrDefault(k) + 1; } continue; }
+        var actor = c.Outer?.Load(); if (actor == null || c.Flags.HasFlag(EObjectFlags.RF_ArchetypeObject) || c.Flags.HasFlag(EObjectFlags.RF_ClassDefaultObject)) continue;
+        if (!Or(c, "bVisible", true) || Or(c, "bHiddenInGame", false) || Or(actor, "bHidden", false) || Or(c, "bIsEditorOnly", false) || Or(actor, "bIsEditorOnlyActor", false)) { hid++; continue; }
+        if (!Get<FPackageIndex>(c, "StaticMesh", out var mi) || mi == null || mi.IsNull) continue; UStaticMesh mesh = null; try { mesh = mi.Load<UStaticMesh>(); } catch { } if (mesh == null) { fails.Add("MESH " + name + " " + c.Name); continue; }
+        var id = Id2(mesh); if (!meshes.ContainsKey(id)) { var r = mesh.RenderData; var L0 = r?.LODs?.FirstOrDefault(); meshes[id] = new JObject { ["tris"] = L0?.Sections?.Sum(s => (long)s.NumTriangles) ?? 0, ["lods"] = r?.LODs?.Length ?? 0, ["nanite"] = r?.NaniteResources != null && r.NaniteResources.NumRootPages > 0, ["sections"] = L0?.Sections?.Length ?? 0 }; }
+        bool lod = actor.ExportType == "LODActor"; if (lod) far++; else n++;
+        string col = null; if (Get<CUE4Parse.UE4.Assets.Objects.FStructFallback>(c, "BodyInstance", out var bi) && bi != null) { if (bi.TryGetValue(out FName pr, "CollisionProfileName")) col = pr.Text; if (bi.TryGetValue(out FName ce, "CollisionEnabled")) col += "/" + ce.Text.Split(':')[^1]; }
+        var o = new JObject { ["level"] = chain + ">" + name, ["actor"] = actor.ExportType, ["label"] = actor.Name, ["comp"] = c.Name, ["mesh"] = id, ["m"] = new JArray(Mul(World(c), at)), ["own"] = new JArray(World(c)), ["lmres"] = Or(c, "bOverrideLightMapRes", false) ? Or(c, "OverriddenLightMapRes", 64) : Or(mesh, "LightMapResolution", 0), ["mats"] = Mats(c), ["col"] = col }; if (c is CUE4Parse.UE4.Assets.Exports.Component.StaticMesh.UStaticMeshComponent smc && smc.LODData is { Length: > 0 } ld) o["lightId"] = ld[0].MapBuildDataId.ToString(); if (lod) o["far"] = true;
+        if (spl && c.TryGetValue(out CUE4Parse.UE4.Assets.Objects.FStructFallback sp, "SplineParams")) { o["spline"] = JObject.Parse(JsonConvert.SerializeObject(sp)); o["axis"] = Or(c, "ForwardAxis", new FName("X")).Text; }
+        var js = c.ExportType.Contains("Instanced") ? (c as CUE4Parse.UE4.Assets.Exports.Component.StaticMesh.UInstancedStaticMeshComponent)?.PerInstanceSMData is { } pi ? JArray.Parse(JsonConvert.SerializeObject(pi)) : null : null; if (js != null && js.Count > 0) o["instances"] = js;
+        place.Add(o);
+    }
+    if (depth == 0) foreach (var q in ex.Where(e => e.ExportType.StartsWith("LevelStreaming"))) Console.WriteLine("  stream " + q.ExportType + " " + (q.TryGetValue(out FSoftObjectPath z, "WorldAsset") ? z.AssetPathName.Text.Split('.')[^1] : "?") + (Or(q, "bShouldBeLoaded", false) ? " load" : "") + (Or(q, "bShouldBeVisible", false) ? " show" : ""));
+    tree[line] = new string(' ', depth * 2) + $"{name}: near {n} far {far} hidden {hid} at ({at[12]:F0},{at[13]:F0},{at[14]:F0})";
+    foreach (var li in ex.Where(e => e.ExportType == "LevelInstance")) { if (!Get<FSoftObjectPath>(li, "CookedWorldAsset", out var w) && !Get<FSoftObjectPath>(li, "WorldAsset", out w)) continue; var m = li.TryGetValue(out UObject rc, "RootComponent") && rc != null ? World(rc) : Id(); Walk(w.AssetPathName.Text.Split('.')[0], Mul(m, at), chain + ">" + name, depth + 1); }
+    if (depth == 0) foreach (var s in ex.Where(e => e.ExportType.StartsWith("LevelStreaming") && e.ExportType != "LevelStreamingVolume")) { if (!s.TryGetValue(out FSoftObjectPath w, "WorldAsset")) continue; var m = Id();
+        Console.Error.WriteLine("streamprops " + w.AssetPathName.Text.Split('.')[^1] + " " + string.Join(", ", s.Properties.Select(z => z.Name.Text + "=" + z.Tag?.GenericValue)));
+        if (s.TryGetValue(out FTransform t, "LevelTransform")) { var q = t.Rotation; m = Trs(t.Translation, q.Rotator(), t.Scale3D); }
+        Walk(w.AssetPathName.Text.Split('.')[0], Mul(m, at), chain + ">" + name, depth + 1); }
+}
+Walk(args[2], Id(), "", 0);
+// ---- baked light: registry entries for the pieces above, and their HQ textures as raw DXT5
+var want = place.Select(x => (string)x["lightId"]).Where(x => x != null).ToHashSet(); var lm = new JObject(); var texUse = new Dictionary<string, CUE4Parse.UE4.Assets.Exports.Texture.UTexture2D>(); int regs = 0;
+var bds = p.Files.Keys.Where(k => k.EndsWith("_BuiltData.uasset", StringComparison.OrdinalIgnoreCase)).OrderBy(k => k).ToList();
+foreach (var bd in bds) { if (args.Contains("nolight")) break; var only = args.FirstOrDefault(q => q.StartsWith("light=")); if (only != null && !System.Text.RegularExpressions.Regex.IsMatch(bd, only[6..])) continue; Console.Error.WriteLine("light " + bd); try { var exs = p.LoadPackage(bd).GetExports().ToList(); foreach (var e in exs.Where(e => e.ExportType == "MapBuildDataRegistry")) { regs++; var js = JObject.Parse(JsonConvert.SerializeObject(e)); if (js["MeshBuildData"] is not JObject mb) continue;
+    foreach (var kv in mb) { if (!want.Contains(kv.Key) || kv.Value["LightMap"] is not JObject l || l["ScaleVectors"] == null) continue; var tn = (string)l["Textures"]?[0]?["ObjectName"]; if (tn == null) continue; var nm = tn.Split(':')[^1].TrimEnd((char)39); var t = exs.OfType<CUE4Parse.UE4.Assets.Exports.Texture.UTexture2D>().FirstOrDefault(q => q.Name == nm); if (t == null) continue;
+        var key = Path.GetFileNameWithoutExtension(bd) + "." + nm; texUse[key] = t; var it = new JObject { ["tex"] = key, ["scale"] = l["ScaleVectors"], ["add"] = l["AddVectors"], ["cs"] = l["CoordinateScale"], ["cb"] = l["CoordinateBias"] }; if (lm[kv.Key] is JArray ar) ar.Add(it); else lm[kv.Key] = new JArray(it); } } } catch (Exception e) { fails.Add("BD " + bd + " " + e.Message.Split((char)10)[0]); } }
+var ld = Path.Combine(Path.GetDirectoryName(args[3]), "lightmaps"); Directory.CreateDirectory(ld); var ti = new JObject(); long tot = 0;
+foreach (var (key, t) in texUse) { try { var mp = t.PlatformData.Mips.First(q => q.BulkData?.Data != null); var data = mp.BulkData.Data; File.WriteAllBytes(Path.Combine(ld, key + ".dxt"), data); tot += data.Length; ti[key] = new JObject { ["w"] = mp.SizeX, ["h"] = mp.SizeY, ["fmt"] = t.Format.ToString(), ["bytes"] = data.Length }; } catch (Exception e) { fails.Add("LMTEX " + key + " " + e.Message.Split((char)10)[0]); } }
+Console.WriteLine($"baked light: wanted {want.Count} found {lm.Count} registries {regs} textures {texUse.Count} {tot >> 20} MB");
+File.WriteAllText(args[3], new JObject { ["meshes"] = JObject.FromObject(meshes), ["place"] = place, ["lights"] = lights, ["starts"] = starts, ["lightmaps"] = lm, ["lmtex"] = ti }.ToString(Formatting.None)); File.WriteAllLines(Path.ChangeExtension(args[3], ".tree.txt"), tree); File.WriteAllLines(Path.ChangeExtension(args[3], ".fails.txt"), fails.Distinct());
+Console.WriteLine($"levels {tree.Count} placements {place.Count} meshes {meshes.Count} fails {fails.Distinct().Count()} other {string.Join(", ", other.Select(k => k.Key + "=" + k.Value))}");

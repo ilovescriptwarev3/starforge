@@ -1,0 +1,209 @@
+{
+    "name": "Level 3",
+    "slot": "LE_Underground_01",
+    "prefabs": [
+        {
+            "prefabType": "Mesh",
+            "idx": "f9fb9fbdded3",
+            "name": "Hemisphere 2m 01a",
+            "mesh": "SM_Hemisphere_2m_01a",
+            "variant": "CG1",
+            "meshId": 712,
+            "position": {
+                "x": 50.0,
+                "y": -500.0,
+                "z": 100.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "18d2fcb370a4",
+            "name": "HologramVoidrunners",
+            "mesh": "SM_HologramVoidrunners",
+            "variant": "",
+            "meshId": 810,
+            "position": {
+                "x": 650.0,
+                "y": -900.0,
+                "z": 300.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "453c4b2f11cc",
+            "name": "HologramDanger",
+            "mesh": "SM_HologramDanger",
+            "variant": "",
+            "meshId": 805,
+            "position": {
+                "x": 350.0,
+                "y": 600.0,
+                "z": 200.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "10dba9a038bb",
+            "name": "Door Bulkhead Frame 01b",
+            "mesh": "SM_Door_Bulkhead_Frame_01b",
+            "variant": "",
+            "meshId": 630,
+            "position": {
+                "x": -200.0,
+                "y": -3900.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "9e26a9a819bd",
+            "name": "Door Close Ind 02a",
+            "mesh": "SM_Door_Close_Ind_02a",
+            "variant": "",
+            "meshId": 626,
+            "position": {
+                "x": -300.0,
+                "y": -850.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "f853431c7107",
+            "name": "Door Close Ind 02a",
+            "mesh": "SM_Door_Close_Ind_02a",
+            "variant": "",
+            "meshId": 626,
+            "position": {
+                "x": 4550.0,
+                "y": 9700.0,
+                "z": 58200.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": -90.00001525878906,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "5624f47ac0d5",
+            "name": "Door Close Ind 02a",
+            "mesh": "SM_Door_Close_Ind_02a",
+            "variant": "",
+            "meshId": 626,
+            "position": {
+                "x": 4250.0,
+                "y": 9700.0,
+                "z": 58200.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": -90.00001525878906,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        }
+    ]
+}

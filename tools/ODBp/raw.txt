@@ -1,0 +1,7 @@
+A2/Content/UI/Fonts/F_MagistralMedium.ufont
+A2/Content/UI/Fonts/MagistralBold.ufont
+A2/Content/UI/Fonts/MagistralBold_Font_TextRender.uasset
+A2/Content/UI/Textures/T_TeamLogos.uasset
+A2/Content/A2/MaterialLibrary/Arenas/T_2DArray_TeamLogos.uasset
+A2/Content/Developers/JaxonStrembitsky/Meshes/SM_RobotPadlockIcon_Locked.uasset
+A2/Content/A2/Enviro/Sets/Tackleball/Arena/SM_TKB_Arena_Door_Shield.uasset

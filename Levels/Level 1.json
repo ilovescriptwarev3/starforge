@@ -1,0 +1,296 @@
+{
+    "name": "Level 1",
+    "slot": "LE_Underground_01",
+    "prefabs": [
+        {
+            "prefabType": "Mesh",
+            "idx": "492a63920cc4",
+            "name": "Hemisphere 2m 01a",
+            "mesh": "SM_Hemisphere_2m_01a",
+            "variant": "CG1",
+            "meshId": 712,
+            "position": {
+                "x": -14050.0,
+                "y": -2550.0,
+                "z": 3775.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "cd4425bdf1c2",
+            "name": "SpawnShuttle 01a",
+            "mesh": "SM_SpawnShuttle_01a",
+            "variant": "",
+            "meshId": 758,
+            "position": {
+                "x": -4750.0,
+                "y": -5200.0,
+                "z": 200.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "a8f584a57ea0",
+            "name": "LE StrikeArena 01a",
+            "mesh": "SM_LE_StrikeArena_01a",
+            "variant": "",
+            "meshId": 744,
+            "position": {
+                "x": -2400.0,
+                "y": -5000.0,
+                "z": 750.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "d787bf9eff68",
+            "name": "Playground BlockBuster 01",
+            "mesh": "SM_Playground_BlockBuster_01",
+            "variant": "",
+            "meshId": 389,
+            "position": {
+                "x": -5150.0,
+                "y": -4550.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "da7ad8cba88a",
+            "name": "ArcadeCabinetA",
+            "mesh": "SM_ArcadeCabinetA",
+            "variant": "",
+            "meshId": 325,
+            "position": {
+                "x": -350.0,
+                "y": -4800.0,
+                "z": 50.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "035a5f14c396",
+            "name": "ArcadeJoystickA",
+            "mesh": "SM_ArcadeJoystickA",
+            "variant": "",
+            "meshId": 326,
+            "position": {
+                "x": -350.0,
+                "y": -4750.0,
+                "z": 75.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "f025bb7db723",
+            "name": "GEN Window Cover 1m 4m 4m 01a",
+            "mesh": "SM_GEN_Window_Cover_1m_4m_4m_01a",
+            "variant": "",
+            "meshId": 522,
+            "position": {
+                "x": 500.0,
+                "y": -7400.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "49334e52357a",
+            "name": "HologramThisWay",
+            "mesh": "SM_HologramThisWay",
+            "variant": "",
+            "meshId": 808,
+            "position": {
+                "x": 1300.0,
+                "y": -5950.0,
+                "z": 150.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "e59014bb873c",
+            "name": "HologramGhost",
+            "mesh": "SM_HologramGhost",
+            "variant": "",
+            "meshId": 806,
+            "position": {
+                "x": 800.0,
+                "y": -5000.0,
+                "z": 550.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        },
+        {
+            "prefabType": "Mesh",
+            "idx": "e7fd1aa8cf5a",
+            "name": "Monitor Large 04a",
+            "mesh": "SM_Monitor_Large_04a",
+            "variant": "",
+            "meshId": 768,
+            "position": {
+                "x": 850.0,
+                "y": -3750.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "serverOnly": false,
+            "__metadata": {
+                "isInteractable": true,
+                "folderName": "",
+                "orderPriority": 0
+            }
+        }
+    ]
+}

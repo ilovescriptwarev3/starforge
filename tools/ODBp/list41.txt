@@ -1,0 +1,2 @@
+A2/Content/A2/Core/Systems/BP_A2GameInstance.uasset
+A2/Content/A2/Audio/BP_Audio_GAIA_FTUE.uasset

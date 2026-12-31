@@ -1,0 +1,36 @@
+Starforge Privacy Policy
+Last updated: December 30, 2026
+
+Starforge is a private virtual reality game for the owner and invited friends. This policy says what information the game uses, why, and how to have it deleted.
+
+What the game uses
+- Meta User ID: used while the game starts, to look up your profile. The game does not save it or send it to anyone else.
+- Meta username (User Profile): shown on your name tag, the player list and the scoreboards. It is saved on your headset and sent to the other players on the same server.
+- A device code: a scrambled code made from your device's identifier. It is used to recognise a player for admin roles, mutes and bans. It cannot be turned back into the identifier.
+- Voice: if you allow the microphone, your voice is sent live to the players near you on the same server. The game does not record or keep it.
+- Gameplay: your movements, outfit, scores and best times are sent to the other players on the same server so that you can play together.
+
+What is kept, and where
+- On your headset: your username, settings, outfit and best times.
+- On the game owner's computer: your current and earlier usernames, your device code, when you last joined, and any admin role, mute, kick or ban with its reason.
+
+Who receives it
+- The other players on your server, as described above.
+- Photon (Exit Games), the service that connects the players. It handles the data and your IP address in order to do that. See Photon's own privacy policy.
+- Meta, which provides your account information under Meta's own privacy policy.
+We do not sell your information, use it for advertising, or share it with anyone else.
+
+How long it is kept
+Information on the owner's computer is kept until you ask for it to be deleted or the game is shut down. Information on your headset is removed when you uninstall the game.
+
+Deleting your information
+Write to the address below with your username, and we will delete what is kept about you. If you are banned, the device code and the ban may be kept until the ban ends.
+
+Children
+Starforge is not meant for children under 13, and we do not knowingly collect information from them. If you believe we have, write to us and we will delete it.
+
+Changes
+If this policy changes, the new version will be posted at this same address with a new date.
+
+Contact
+[PUT YOUR CONTACT EMAIL HERE]

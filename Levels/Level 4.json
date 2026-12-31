@@ -1,0 +1,180 @@
+{
+ "name": "Level 4",
+ "slot": "LE_Underground_01",
+ "prefabs": [
+  {
+   "prefabType": "Mesh",
+   "idx": "773c2c380b72",
+   "name": "GrassPatch Angle flipped",
+   "mesh": "SM_GrassPatch_Angle_flipped",
+   "variant": "",
+   "meshId": 600,
+   "position": {
+    "x": 900.0,
+    "y": -100.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "203a55ceeb94",
+   "name": "Tree Mech 3m 01a",
+   "mesh": "SM_Tree_Mech_3m_01a",
+   "variant": "",
+   "meshId": 390,
+   "position": {
+    "x": 750.0,
+    "y": 200.0,
+    "z": 25.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "ddb8204c5449",
+   "name": "Tree Mech 3m 01a",
+   "mesh": "SM_Tree_Mech_3m_01a",
+   "variant": "",
+   "meshId": 390,
+   "position": {
+    "x": 1000.0,
+    "y": -250.0,
+    "z": 25.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "af13b6ca969e",
+   "name": "Tree Mech 3m 01a",
+   "mesh": "SM_Tree_Mech_3m_01a",
+   "variant": "",
+   "meshId": 390,
+   "position": {
+    "x": 800.0,
+    "y": -300.0,
+    "z": 25.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "e30d2405fcbd",
+   "name": "Tree Mech 4m 01a",
+   "mesh": "SM_Tree_Mech_4m_01a",
+   "variant": "",
+   "meshId": 392,
+   "position": {
+    "x": 850.0,
+    "y": -50.0,
+    "z": 25.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  },
+  {
+   "prefabType": "Mesh",
+   "idx": "978579239919",
+   "name": "Tree Mech 6m 01a",
+   "mesh": "SM_Tree_Mech_6m_01a",
+   "variant": "",
+   "meshId": 394,
+   "position": {
+    "x": 1050.0,
+    "y": -100.0,
+    "z": 25.0
+   },
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "serverOnly": false,
+   "__metadata": {
+    "isInteractable": true,
+    "folderName": "",
+    "orderPriority": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+A2/Content/A2/Maps/PlayerStart/PlayerStart_Spawn.umap
+A2/Content/A2/Maps/PlayerStart/PlayerStart_Hangar.umap
+A2/Content/A2/Maps/PlayerStart/PlayerStart_FTUE.umap
+A2/Content/A2/Maps/PlayerStart/PlayerStart_LD.umap
+A2/Content/A2/Maps/PlayerStart/PlayerStart_Volumes.umap
+A2/Content/A2/Maps/PlayerStart/PlayerStart_Exterior.umap

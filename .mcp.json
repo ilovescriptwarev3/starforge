@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "starforge": {
+      "command": "python",
+      "args": ["F:/ODMapKit/Dashboard/mcp_server.py"]
+    }
+  }
+}

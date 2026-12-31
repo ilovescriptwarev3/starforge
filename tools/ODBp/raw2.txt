@@ -1,0 +1,2 @@
+A2/Content/A2/MaterialLibrary/Arenas/T_2DArray_TeamLogos.uasset
+A2/Content/A2/MaterialLibrary/Arenas/T_2DArray_TeamLogos.uexp

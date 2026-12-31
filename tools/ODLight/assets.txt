@@ -1,0 +1,4 @@
+A2/Content/A2/Enviro/Vista/BP_Skybox.uasset
+A2/Content/A2/MaterialLibrary/Vista/MM_Skybox.uasset
+A2/Content/A2/MaterialLibrary/Vista/MI_Skybox.uasset
+A2/Content/A2/MaterialLibrary/Vista/TC_Skybox_Nebula.uasset
