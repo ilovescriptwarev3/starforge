@@ -54,6 +54,10 @@ The full-quality station rebuilt from the game's own level data. Open `Assets/St
 - Rebuild: tools/ODLevel -> tools/station.py -> StationBuilder.RelightAll / Refresh. Material rules: tools/kitmat.py with raw/switches.json (the game's own switches).
 - Not there: cosmetics, moving trams/lifts, working doors/boards/shops, animated effects.
 
+## Level Editor (1-1-27)
+The UI of level editor does need a bit of work, but it should be fine until release. 
+- We can get an idea of what the UI should look like from a YouTube video `https://www.youtube.com/watch?v=elGJHxG0Jjc&t=1542s` or simply search `Orion Drift Level Editor` on YouTube and you can find some references to what the UI should look like.
+
 ## Station status (2026-12-27): built and checked
 - All 9 districts load, collision 2,742,764 triangles builds in ~12 s, player lands at every start (Central is zero-g). Pictures: `station_check.png`, `pictures/`.
 - Far copies use the game's own baked pictures: `tools/ODHlod` -> `raw/hlod/hlod.json` + PNGs; `station.py` matches them by slot name.
